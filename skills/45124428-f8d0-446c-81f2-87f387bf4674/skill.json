@@ -1,0 +1,28 @@
+{
+  "id": "45124428-f8d0-446c-81f2-87f387bf4674",
+  "name": "subagent-driven-development",
+  "description": "Use when executing implementation plans with independent tasks in the current session",
+  "source_type": "git",
+  "source_ref": "https://github.com/obra/superpowers",
+  "source_subpath": "skills/subagent-driven-development",
+  "source_revision": "22f0b463e7a5e579904dd6211a520321035526f7",
+  "tags": [],
+  "content_hash": "77cdcada06676228dc6ef8e12a5f6f9e370cd5286cbc4bab2cd31bb721a79bed",
+  "files": {
+    "SKILL.md": "1baf70e307bde682c462513c86116333f1f066168c6710f45145bf5f0b00828d",
+    "implementer-prompt.md": "81dd9d5a3fb0b09b96b5829f03b9796842f3199ef7591d1ba1c2db2a515f64d0",
+    "re-review-prompt.md": "ad54d0a10f1c2c8e656456e0a46e654af5dfe5ee6bcef63428cfd69b8dcd9311",
+    "references/batching.md": "b54dc7e23dbfb90db89bcb2fb3af591aabf6a271a165fbc0da4c6f9439980eac",
+    "references/cannot-verify.md": "e698713a15e0eabf1a2ab26ffe1bb04bf70c9d6d2e2060d44a0f9a1bdd4408bf",
+    "references/final-review.md": "6c9e12093e46c4ad0a203bc07709c17e3470f855f1b78e55c5e7b722a012a32c",
+    "references/fix-loop.md": "1938ce707915efc44021e563ebc29666329e20ad861b6c50b89f305b8f4e8d8b",
+    "references/handling-reports.md": "8f759cdd4936220c38aab05b6d6c48c6df8ac8f146b0f37a6d2facbf87133c67",
+    "references/preflight.md": "3ea21c5fc1af1a190ac8a9d19ceb0849b47bf2ffe27b87dffcc21b6a0539776c",
+    "references/resuming.md": "ff6e38bde2276faa2a7e93513086caded0ea10edbf2ec7f349a7e3b0d7c668c4",
+    "scripts/review-package": "1ec81e7d87d93ecbe33c282f267f9365f7bd985c360dede649715fe5a276c139",
+    "scripts/sdd-repo": "8b63d61c6094502c0392d12415e3637f055ed24e3d6c1558c7ed7cbe42caebf7",
+    "scripts/sdd-workspace": "ce59a387deb251e3d85f001ddf17f20f31de56dfc4b0b3ed8e9f9227d2221616",
+    "scripts/task-brief": "fd342707660541e2a95efffc507c719361eb3d684862d2de96ca58c06466ebc7",
+    "task-reviewer-prompt.md": "61a04c2fb29907887d8babee1594f5e35ae26d461e7e584f5b7c283215165e08"
+  }
+}

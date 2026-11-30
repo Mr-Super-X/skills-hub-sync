@@ -1,0 +1,15 @@
+{
+  "id": "006f2059-2d26-4257-93f2-606a101daec7",
+  "name": "requesting-code-review",
+  "description": "Use when completing tasks, implementing major features, or before merging to verify work meets requirements",
+  "source_type": "git",
+  "source_ref": "https://github.com/obra/superpowers",
+  "source_subpath": "skills/requesting-code-review",
+  "source_revision": "22f0b463e7a5e579904dd6211a520321035526f7",
+  "tags": [],
+  "content_hash": "9cf1c70af1cab396d64f24a4fe9b9edadf0b19cfb6dcec1c2c78101e15efff0c",
+  "files": {
+    "SKILL.md": "2180e14a448e9410bec88e6646a2d1f0ce7fdd58de27388c1e052e929679d2bc",
+    "code-reviewer.md": "82e370be6b3447523816286195571e4216ba56ba1ad6ad0e87862294c4c78dcb"
+  }
+}

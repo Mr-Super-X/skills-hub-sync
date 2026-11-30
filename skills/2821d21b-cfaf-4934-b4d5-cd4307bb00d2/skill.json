@@ -1,0 +1,14 @@
+{
+  "id": "2821d21b-cfaf-4934-b4d5-cd4307bb00d2",
+  "name": "gsap-plugins",
+  "description": "Official GSAP skill for GSAP plugins — registration, ScrollToPlugin, ScrollSmoother, Flip, Draggable, Inertia, Observer, SplitText, ScrambleText, SVG and physics plugins, CustomEase, EasePack, CustomWiggle, CustomBounce, GSDevTools. Use when the user asks about a GSAP plugin, scroll-to, flip animations, draggable, SVG drawing, or plugin registration.",
+  "source_type": "git",
+  "source_ref": "https://github.com/greensock/gsap-skills",
+  "source_subpath": "skills/gsap-plugins",
+  "source_revision": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+  "tags": [],
+  "content_hash": "78d372036a2dceaef17867cacde7e7ad56c080b2f34b2eeb8cbcc7ba8e315821",
+  "files": {
+    "SKILL.md": "a755f587a107ae5c9f4f35702f6e0d870774c6930e28a082c4e9ebb1d2c7bf06"
+  }
+}

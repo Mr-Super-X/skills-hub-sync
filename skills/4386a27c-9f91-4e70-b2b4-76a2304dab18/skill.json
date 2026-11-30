@@ -1,0 +1,14 @@
+{
+  "id": "4386a27c-9f91-4e70-b2b4-76a2304dab18",
+  "name": "writing-plans",
+  "description": "Use when you have a spec or requirements for a multi-step task, before touching code",
+  "source_type": "git",
+  "source_ref": "https://github.com/obra/superpowers",
+  "source_subpath": "skills/writing-plans",
+  "source_revision": "22f0b463e7a5e579904dd6211a520321035526f7",
+  "tags": [],
+  "content_hash": "757417e089f837e0f8f5eb337fc9dbaa08c948e2791d51739908a3b3ae0c4f37",
+  "files": {
+    "SKILL.md": "a6c67c1900064347c2a329990dd3c555657c51c3ec53b259a08aa01a2c26139a"
+  }
+}

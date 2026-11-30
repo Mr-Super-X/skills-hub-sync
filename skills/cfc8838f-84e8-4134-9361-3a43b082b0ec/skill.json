@@ -1,0 +1,14 @@
+{
+  "id": "cfc8838f-84e8-4134-9361-3a43b082b0ec",
+  "name": "dispatching-parallel-agents",
+  "description": "Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies",
+  "source_type": "git",
+  "source_ref": "https://github.com/obra/superpowers",
+  "source_subpath": "skills/dispatching-parallel-agents",
+  "source_revision": "22f0b463e7a5e579904dd6211a520321035526f7",
+  "tags": [],
+  "content_hash": "d6839f4e66fb82837b130fba8a7cfbed41504adc9d271b3d877fbeabb6100cab",
+  "files": {
+    "SKILL.md": "1968923066f3b707eb01d1992cdf4c42284c3855f70253b9cd5000ff45fca13c"
+  }
+}

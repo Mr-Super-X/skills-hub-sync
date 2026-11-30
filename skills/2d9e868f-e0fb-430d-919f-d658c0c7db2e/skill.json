@@ -1,0 +1,14 @@
+{
+  "id": "2d9e868f-e0fb-430d-919f-d658c0c7db2e",
+  "name": "using-git-worktrees",
+  "description": "Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated workspace exists via native tools or git worktree fallback",
+  "source_type": "git",
+  "source_ref": "https://github.com/obra/superpowers",
+  "source_subpath": "skills/using-git-worktrees",
+  "source_revision": "22f0b463e7a5e579904dd6211a520321035526f7",
+  "tags": [],
+  "content_hash": "fd73a84b767acf5c4d9cf66db3f8e52f7083b785dfaf19591b6238954ce5ecde",
+  "files": {
+    "SKILL.md": "8cfb86f121269e8f7f12361e6795c4f6738828340e28964c9229d365666c9edd"
+  }
+}

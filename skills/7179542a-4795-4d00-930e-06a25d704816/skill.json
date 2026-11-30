@@ -1,0 +1,14 @@
+{
+  "id": "7179542a-4795-4d00-930e-06a25d704816",
+  "name": "gsap-performance",
+  "description": "Official GSAP skill for performance — prefer transforms, avoid layout thrashing, will-change, batching. Use when optimizing GSAP animations, reducing jank, or when the user asks about animation performance, FPS, or smooth 60fps.",
+  "source_type": "git",
+  "source_ref": "https://github.com/greensock/gsap-skills",
+  "source_subpath": "skills/gsap-performance",
+  "source_revision": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+  "tags": [],
+  "content_hash": "b8d39a6af0a82398b93237f0b0bb8b7859a5aa24b0caac6e42ee115d205122ff",
+  "files": {
+    "SKILL.md": "2dd51f19a7fcabe1c06caee9e61554485696d05003396c528237aba970a959ce"
+  }
+}

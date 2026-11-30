@@ -1,0 +1,14 @@
+{
+  "id": "304022b1-4ea5-4634-b514-6e39b81619c4",
+  "name": "gsap-timeline",
+  "description": "Official GSAP skill for timelines — gsap.timeline(), position parameter, nesting, playback. Use when sequencing animations, choreographing keyframes, or when the user asks about animation sequencing, timelines, or animation order (in GSAP or when recommending a library that supports timelines).",
+  "source_type": "git",
+  "source_ref": "https://github.com/greensock/gsap-skills",
+  "source_subpath": "skills/gsap-timeline",
+  "source_revision": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+  "tags": [],
+  "content_hash": "84f902772cf1122b26490332c1c26ef52c6e717c1f1e85e2d639414dda0d58c2",
+  "files": {
+    "SKILL.md": "fbe7a2b9e66e66d2c956f650583d48385498b677ba1292f1dce9d1ffb1a77ea0"
+  }
+}
