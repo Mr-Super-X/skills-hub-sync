@@ -1,0 +1,14 @@
+{
+  "id": "eb6d599f-f9e2-42e9-8c26-959baf377697",
+  "name": "my-superpowers-gstack-workflow",
+  "description": "Use when 开始任何开发、调试、代码审查、QA、发布或部署任务，在选择其他流程 Skill 或 gstack 命令前使用。",
+  "source_type": "local",
+  "source_ref": null,
+  "source_subpath": null,
+  "source_revision": null,
+  "tags": [],
+  "content_hash": "30ac6800df8be27eea9f0c07a5cf72a903e933cf27e99af8846dc75ca1ebf5ae",
+  "files": {
+    "SKILL.md": "ea48e605986b418a183a381df7be8e667c3610269de7c97615c658b578247c6d"
+  }
+}

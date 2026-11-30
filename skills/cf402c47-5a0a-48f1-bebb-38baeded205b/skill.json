@@ -1,0 +1,14 @@
+{
+  "id": "cf402c47-5a0a-48f1-bebb-38baeded205b",
+  "name": "my-debugging",
+  "description": "调试与根因排查规范。当遇到 Bug、报错堆栈、测试失败、页面白屏、接口偶发失败、构建报错、样式错乱、行为与预期不符、\"时好时坏\"，或用户反馈\"还是不行\"\"又报错了\"、同一问题反复修不好、需要加临时调试日志/插桩、排查 AI 代理或生成代码失败时使用。",
+  "source_type": "local",
+  "source_ref": null,
+  "source_subpath": null,
+  "source_revision": null,
+  "tags": [],
+  "content_hash": "d979d01807a59b00cfad847321cbb6a1b370fce1c156c4d11e5ae3585a6f6bf3",
+  "files": {
+    "SKILL.md": "3af4baa35ffa59c7046b7954bcb8424d8cb94b45f059c84ccf3b189350cf4970"
+  }
+}

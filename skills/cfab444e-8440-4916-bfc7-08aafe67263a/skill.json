@@ -1,0 +1,14 @@
+{
+  "id": "cfab444e-8440-4916-bfc7-08aafe67263a",
+  "name": "my-delivery-checklist",
+  "description": "交付前的自检门禁与交付报告格式——逐项区分已通过/未通过/未执行，要求可复现的验证证据。当完成任务准备交付、汇报工作结果、或被要求总结变更时使用。",
+  "source_type": "local",
+  "source_ref": null,
+  "source_subpath": null,
+  "source_revision": null,
+  "tags": [],
+  "content_hash": "95072d5d93eb6b89532516cfc2b88f04b627efdb64daf394cb447c1e4f96c003",
+  "files": {
+    "SKILL.md": "094b1b1693ce19bb59d23a3867d7e5f1bc42900afa56d1c9f5293d3b4233a46c"
+  }
+}

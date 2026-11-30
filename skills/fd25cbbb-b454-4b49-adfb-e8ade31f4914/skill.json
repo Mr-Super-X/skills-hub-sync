@@ -1,0 +1,18 @@
+{
+  "id": "fd25cbbb-b454-4b49-adfb-e8ade31f4914",
+  "name": "teach",
+  "description": "在当前工作空间内教用户一项新技能或概念（多会话、有状态、目标驱动）。基于 mattpocock/skills 的 teach 技能（中文版）。",
+  "source_type": "local",
+  "source_ref": null,
+  "source_subpath": null,
+  "source_revision": null,
+  "tags": [],
+  "content_hash": "e09bf79b6612c908d60e9484e399189b7619c56e79d66031f0bf3b9a74e9a8c6",
+  "files": {
+    "GLOSSARY-FORMAT.md": "ad3e4d949be83bf8e1e53accef808c08532344e68e301be11f1b7303b003ae6e",
+    "LEARNING-RECORD-FORMAT.md": "7e15a8b1518dc6e519eb65399e9b9e80a0e806b6df467440723c069a3da69042",
+    "MISSION-FORMAT.md": "b6883dfaf6dff30e445b62106cea3d37450253067c294a12d2174bd3713d7920",
+    "RESOURCES-FORMAT.md": "3cff69e6411a8703d33d2c721e08feece8b6f9ccb8b3d21eb5dc046a6ef89425",
+    "SKILL.md": "429721fda3cb663467311606ce1c2546bd4d9b0264608f79d8b7d202e9e4c62e"
+  }
+}

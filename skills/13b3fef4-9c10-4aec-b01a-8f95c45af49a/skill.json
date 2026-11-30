@@ -1,0 +1,14 @@
+{
+  "id": "13b3fef4-9c10-4aec-b01a-8f95c45af49a",
+  "name": "my-requirements-design",
+  "description": "分析软件需求、梳理业务流程与约束、评估现有系统，并设计可落地的技术方案。适用于新功能开发、复杂需求、系统建设、架构调整、技术改造及方案评审。",
+  "source_type": "local",
+  "source_ref": null,
+  "source_subpath": null,
+  "source_revision": null,
+  "tags": [],
+  "content_hash": "81062526c8aa32e77de73113da773674396c13a4c33e1db6444cc416db8b980b",
+  "files": {
+    "SKILL.md": "a08810648c45ec5596351701995a17809c8ab0f11591c3ac8fefa437f2085aa1"
+  }
+}

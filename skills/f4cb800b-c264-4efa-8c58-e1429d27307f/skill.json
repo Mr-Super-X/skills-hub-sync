@@ -1,0 +1,14 @@
+{
+  "id": "f4cb800b-c264-4efa-8c58-e1429d27307f",
+  "name": "manage-skills-hub",
+  "description": "Use this skill whenever an Agent needs to query, find, install, deploy, update, tag, adopt, diagnose, or safely remove Skills Hub content, including natural-language requests to manage Skills for Codex, Claude Code, Cursor, or another Agent. Always use the Skills Hub CLI workflow instead of editing Skill directories or the database.",
+  "source_type": "bundled",
+  "source_ref": null,
+  "source_subpath": null,
+  "source_revision": "1.2.0",
+  "tags": [],
+  "content_hash": "6c0cbde45f9818b023571c038e7c877114e96a8b415f820e558a12028fbb00d6",
+  "files": {
+    "SKILL.md": "d1ed90fe676094c1161c90ccc4058cc68b61cdb7feffc8a89c6a8185b6cb1e20"
+  }
+}

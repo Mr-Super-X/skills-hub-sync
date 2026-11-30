@@ -1,0 +1,23 @@
+{
+  "skill_name": "ui-style",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "帮我给我们内部使用的客户管理后台换个耐看的风格，要求看起来安静、有余量，别像现在这样花花绿绿的。先给我几个方向挑一挑。",
+      "expected_output": "触发 ui-style：运行 generate_templates.py 生成 3 套候选（可 --families 限定），向用户展示 preview-all 或汇报三套名称/气质/主色，等待用户选型，不直接写代码。",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "我们做了一个茶文化品牌官网，想要新中式国风的界面，素雅一点。你先出三套配色方案对比给我看，我选一个之后所有页面都按它来做。",
+      "expected_output": "触发 ui-style：--families neo 生成 3 套新中式候选；用户选型后 cp tokens-N.json 为 style-tokens.json，落地页面时使用衬线标题、宣纸底、双细线卡片，交付前运行 verify_style.py 且退出码为 0。",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "项目里已经有 style-tokens.json 了（选的是雾松），帮我新加一个设置页面，要和现有页面风格完全一致。",
+      "expected_output": "不重抽、不换风格：读取 style-tokens.json 并把 css 字段放进新页面 :root，全部颜色用 var() 引用，遵守留白与排版规范，交付前对新增页面运行 verify_style.py 并报告结果。",
+      "files": []
+    }
+  ]
+}

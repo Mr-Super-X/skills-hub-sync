@@ -1,0 +1,14 @@
+{
+  "id": "444368a1-7412-4fa7-bd53-57a9284e3ceb",
+  "name": "my-architecture-page-doc",
+  "description": "当用户要求输出页面级架构文档 / 页面设计文档时使用。提供用户操作流程、UI 交互映射、状态机、调用链、状态分布、API 清单、性能、可观测性、可访问性、TODO 十大模块模板与质量检查标准。",
+  "source_type": "local",
+  "source_ref": null,
+  "source_subpath": null,
+  "source_revision": null,
+  "tags": [],
+  "content_hash": "568bc261a3e731bb76940631431c06d553af1726ebbabc3bee617d0789ac5492",
+  "files": {
+    "SKILL.md": "c7eb130c2cd31cf4e379b4567299b4ae67881451315198d25921610b50b6b4f9"
+  }
+}

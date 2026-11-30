@@ -1,0 +1,14 @@
+{
+  "id": "450d1e2a-7338-482f-80db-ef54f6f7d318",
+  "name": "my-task-execution",
+  "description": "按任务复杂度与风险分级执行开发任务：快速任务直接做，标准任务先计划后分步验证，高风险任务先确认方案与回滚。开始任何开发任务、判断任务粒度、决定是否制定方案/调用子代理/升级确认时使用。",
+  "source_type": "local",
+  "source_ref": null,
+  "source_subpath": null,
+  "source_revision": null,
+  "tags": [],
+  "content_hash": "d6c3e4092273b6f39058067ab031e98116585fc4621f5001d9f24aa634fc2e9d",
+  "files": {
+    "SKILL.md": "4f0290c77b59bbc5ec011a4dbe1728bf77e2cbf0981e6c72fe11331447c0e652"
+  }
+}

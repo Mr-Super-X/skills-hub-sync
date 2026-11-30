@@ -1,0 +1,14 @@
+{
+  "id": "6bb736e7-4a52-4091-baa5-29485d24de34",
+  "name": "my-frontend",
+  "description": "Use when 开发、修改或审查前端代码，包括页面、组件、表单、异步 UI、路由、客户端状态、React、Vue、Nuxt、TypeScript 前端逻辑和前端交付自检。",
+  "source_type": "local",
+  "source_ref": null,
+  "source_subpath": null,
+  "source_revision": null,
+  "tags": [],
+  "content_hash": "7a0b59b5fce570a478053b65fb5205bd2a2193b6d857a41abeba5bd5e63b8393",
+  "files": {
+    "SKILL.md": "b0184f4cb0105004803bb2839f665b31978784eb30cee75010367476cd9849e4"
+  }
+}

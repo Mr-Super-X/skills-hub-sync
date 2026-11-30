@@ -1,0 +1,14 @@
+{
+  "id": "f3a2881b-f20b-4cfa-bd97-22f08fa16497",
+  "name": "my-dependencies",
+  "description": "外部信息检索与依赖引入前的验证规范——包名必须经真实注册表确认，依赖必须经过必要性、安全性、传递影响和版本锁定检查。当涉及第三方库 API、CLI 参数、不确定接口签名、或考虑新增/修改依赖时使用。",
+  "source_type": "local",
+  "source_ref": null,
+  "source_subpath": null,
+  "source_revision": null,
+  "tags": [],
+  "content_hash": "8a139de5865ebf1f7989ae4108335294d65e4f144853f278cca917d8f7de23ee",
+  "files": {
+    "SKILL.md": "c88efb172f20ed2858028adb04f08ae71d8312ce742271116169bc60f87e3dd3"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "079f5d18-4247-42f2-82c3-ee50c17bddf8",
+  "name": "my-comments",
+  "description": "Use when 新增或修改任何代码，或编写、维护、审查代码注释、JSDoc 或 TODO。",
+  "source_type": "local",
+  "source_ref": null,
+  "source_subpath": null,
+  "source_revision": null,
+  "tags": [],
+  "content_hash": "b588fd3483149276de844ed6ad337f8998a0098aa1b11f07cfa1b80efbacc458",
+  "files": {
+    "SKILL.md": "ba885df06b90338973f99f01bfebb052e213a95de498281814e953d735bd854a"
+  }
+}

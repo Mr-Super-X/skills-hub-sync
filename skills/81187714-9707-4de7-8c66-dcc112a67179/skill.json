@@ -1,0 +1,14 @@
+{
+  "id": "81187714-9707-4de7-8c66-dcc112a67179",
+  "name": "my-tech-blog",
+  "description": "撰写技术文章 / 技术博客 / 踩坑总结 / 最佳实践文章时使用。提供 8 章节强制结构、标题与 TL;DR 规范、代码块与图表规范、各平台长度建议、发布前质量自检清单。",
+  "source_type": "local",
+  "source_ref": null,
+  "source_subpath": null,
+  "source_revision": null,
+  "tags": [],
+  "content_hash": "eae88df3d171afb03408353bd35fe2e5385480232b2ca9864e14f64910592219",
+  "files": {
+    "SKILL.md": "3108f1a5faebe7a1f29ba4874e3b5874e8fbfa1ca8bbd8dab2e694814ef9aa9d"
+  }
+}
