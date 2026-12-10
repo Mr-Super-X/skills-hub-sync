@@ -1,0 +1,15 @@
+{
+  "id": "90dba337-ac36-425b-8479-2291a35a7462",
+  "name": "frontend-design",
+  "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.",
+  "source_type": "git",
+  "source_ref": "https://github.com/anthropics/skills",
+  "source_subpath": "skills/frontend-design",
+  "source_revision": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+  "tags": [],
+  "content_hash": "889593bda98299fed147ea1a9a8f3515c7959996e405ba6d5a6428e6a69c34ed",
+  "files": {
+    "LICENSE.txt": "eb3d7b5485466acbd81f2b496f595ab637d2792e268206b27d99e793bdb67549",
+    "SKILL.md": "b8009ae690dfa69edc7f08bb8715f32db8817112cfa4388741dbaf876c237df8"
+  }
+}
