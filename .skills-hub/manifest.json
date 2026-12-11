@@ -352,14 +352,16 @@
       "source_subpath": null,
       "source_revision": null,
       "tags": [],
-      "content_hash": "36b640b469a3e1a1f3e019a2dc8ce4a78c02ac53a4291ca6503a3b3be4fd077e",
+      "content_hash": "fea1dc86b3a92836cfd942ab1ff2de85af35f5ccbbaed6ba9b51d3fd36a7ffcb",
       "files": {
-        "SKILL.md": "64c3cc9c3b2b2b53049e34d090e3641a3f8a15ae33d52fa72d0632c68d38a913",
-        "references/contract-checklist.md": "d8f782c3eb9108d6a083e8a148de3f2a4b2bfdbb8853b5b9bb569d6757e37e0e",
-        "references/environment-and-network.md": "d60f0b1ace61c19f470e345f3d90a77215256a067c16716bb330c37e570fe6f9",
-        "references/report-template.md": "7d38d27bea951a742ac7b2f4592c4905f0c3c7b7c3e2315a37efbeb79b7ad263",
-        "references/troubleshooting.md": "96420b06b07c3c0eddd2ab469027385a5f01ff87ab3e0e7fc7bb09cdf9f6b15f",
-        "references/verification.md": "3e14bc7c6e188bbbc5b4c5b7764d6bd62c6d083ee5b46a97376e69ef51e46bf0"
+        "SKILL.md": "2896c63d30a80d9dc92734884fb7719938067731e444e2989d7c43ffcab219fd",
+        "evals/evals.json": "a6903abef4996ff883757dea4d0c07c1e973ec88e24b661211048d5502bbe7f1",
+        "evals/validate_structure.py": "28f43a10744040d47bfa324fba8115ebd9ac781d63d2ea2dc74e6bdcb54dda5f",
+        "references/contract-checklist.md": "130e0f049f6f5b1c50aab71f123e6dad47b715435ff6b51faf98b6d21e0f7a15",
+        "references/environment-and-network.md": "1d2562c61a7a234b6dfb61392b0df72a6fc4f55baa06d1fd422fb5f550cfc0b2",
+        "references/report-template.md": "5e42b14d50c64a97fcb1377b48cdcbfe99949b9bde6863d4d04fc9ac6eb9053c",
+        "references/troubleshooting.md": "87715191461f59a3eec16ca588bc14d96a8138e2a2a1509d0908f3c8e39521fb",
+        "references/verification.md": "c572fa53d5769671e6e054d5dee43138934edd6e6b85cef51c4b6ff669d885b9"
       }
     },
     "7ecd4e1a-c4c4-4ade-8a6e-2e5253d13a64": {
