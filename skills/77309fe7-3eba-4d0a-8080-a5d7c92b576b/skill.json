@@ -1,0 +1,19 @@
+{
+  "id": "77309fe7-3eba-4d0a-8080-a5d7c92b576b",
+  "name": "my-fe-be-integration",
+  "description": "执行前后端联调、真实接口接入、Mock 切换、接口契约核验、请求异常排查及业务闭环验收。用户要求对接接口、联调页面、排查请求或验证前后端数据一致性时使用。基于真实代码、环境和运行证据，不编造接口或验证结果。",
+  "source_type": "local",
+  "source_ref": null,
+  "source_subpath": null,
+  "source_revision": null,
+  "tags": [],
+  "content_hash": "36b640b469a3e1a1f3e019a2dc8ce4a78c02ac53a4291ca6503a3b3be4fd077e",
+  "files": {
+    "SKILL.md": "64c3cc9c3b2b2b53049e34d090e3641a3f8a15ae33d52fa72d0632c68d38a913",
+    "references/contract-checklist.md": "d8f782c3eb9108d6a083e8a148de3f2a4b2bfdbb8853b5b9bb569d6757e37e0e",
+    "references/environment-and-network.md": "d60f0b1ace61c19f470e345f3d90a77215256a067c16716bb330c37e570fe6f9",
+    "references/report-template.md": "7d38d27bea951a742ac7b2f4592c4905f0c3c7b7c3e2315a37efbeb79b7ad263",
+    "references/troubleshooting.md": "96420b06b07c3c0eddd2ab469027385a5f01ff87ab3e0e7fc7bb09cdf9f6b15f",
+    "references/verification.md": "3e14bc7c6e188bbbc5b4c5b7764d6bd62c6d083ee5b46a97376e69ef51e46bf0"
+  }
+}

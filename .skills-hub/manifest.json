@@ -343,6 +343,25 @@
         "SKILL.md": "2dd51f19a7fcabe1c06caee9e61554485696d05003396c528237aba970a959ce"
       }
     },
+    "77309fe7-3eba-4d0a-8080-a5d7c92b576b": {
+      "id": "77309fe7-3eba-4d0a-8080-a5d7c92b576b",
+      "name": "my-fe-be-integration",
+      "description": "执行前后端联调、真实接口接入、Mock 切换、接口契约核验、请求异常排查及业务闭环验收。用户要求对接接口、联调页面、排查请求或验证前后端数据一致性时使用。基于真实代码、环境和运行证据，不编造接口或验证结果。",
+      "source_type": "local",
+      "source_ref": null,
+      "source_subpath": null,
+      "source_revision": null,
+      "tags": [],
+      "content_hash": "36b640b469a3e1a1f3e019a2dc8ce4a78c02ac53a4291ca6503a3b3be4fd077e",
+      "files": {
+        "SKILL.md": "64c3cc9c3b2b2b53049e34d090e3641a3f8a15ae33d52fa72d0632c68d38a913",
+        "references/contract-checklist.md": "d8f782c3eb9108d6a083e8a148de3f2a4b2bfdbb8853b5b9bb569d6757e37e0e",
+        "references/environment-and-network.md": "d60f0b1ace61c19f470e345f3d90a77215256a067c16716bb330c37e570fe6f9",
+        "references/report-template.md": "7d38d27bea951a742ac7b2f4592c4905f0c3c7b7c3e2315a37efbeb79b7ad263",
+        "references/troubleshooting.md": "96420b06b07c3c0eddd2ab469027385a5f01ff87ab3e0e7fc7bb09cdf9f6b15f",
+        "references/verification.md": "3e14bc7c6e188bbbc5b4c5b7764d6bd62c6d083ee5b46a97376e69ef51e46bf0"
+      }
+    },
     "7ecd4e1a-c4c4-4ade-8a6e-2e5253d13a64": {
       "id": "7ecd4e1a-c4c4-4ade-8a6e-2e5253d13a64",
       "name": "my-subagent-orchestration",
@@ -563,20 +582,6 @@
         "references/capabilities.md": "6ca5346268f1cd67939b0246e90fa5c5cf4cb02a05666ef384d70967b2679507",
         "references/maintenance.md": "40c4d09f0cba5943a69c9b896fd25efb41b41e2ae1619c798a1cdd40158b6c46",
         "references/sessions.md": "bafb4262b1b20e7a38eb1dc8b2d67ce1bb5ad85891f510e59d25f667c3989a63"
-      }
-    },
-    "eb6d599f-f9e2-42e9-8c26-959baf377697": {
-      "id": "eb6d599f-f9e2-42e9-8c26-959baf377697",
-      "name": "my-superpowers-gstack-workflow",
-      "description": "Use when 开始任何开发、调试、代码审查、QA、发布或部署任务，在选择其他流程 Skill 或 gstack 命令前使用。",
-      "source_type": "local",
-      "source_ref": null,
-      "source_subpath": null,
-      "source_revision": null,
-      "tags": [],
-      "content_hash": "30ac6800df8be27eea9f0c07a5cf72a903e933cf27e99af8846dc75ca1ebf5ae",
-      "files": {
-        "SKILL.md": "ea48e605986b418a183a381df7be8e667c3610269de7c97615c658b578247c6d"
       }
     },
     "f31cba2c-7d3f-40a8-b991-7988463cf3c9": {
