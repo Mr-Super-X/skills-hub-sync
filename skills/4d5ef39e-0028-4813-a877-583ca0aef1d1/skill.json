@@ -1,0 +1,14 @@
+{
+  "id": "4d5ef39e-0028-4813-a877-583ca0aef1d1",
+  "name": "my-page-development",
+  "description": "指导前端页面的结构设计、布局规划、骨架实现、分阶段开发与页面验收。适用于新建页面、页面改版、复杂布局、业务表单、管理后台、移动端页面及数据大屏等场景。重点防止页面结构不合理、信息层级混乱、未经布局确认直接实现细节，以及一次性开发导致的大规模返工。",
+  "source_type": "local",
+  "source_ref": null,
+  "source_subpath": null,
+  "source_revision": null,
+  "tags": [],
+  "content_hash": "3d2537cfc1da094221951bc4f93b203cf2348f1afdd17567225db04e7592ae03",
+  "files": {
+    "SKILL.md": "924711927cd059dd932c905bc5fc3cf8cf073108567a2d75076fe20725e7f300"
+  }
+}

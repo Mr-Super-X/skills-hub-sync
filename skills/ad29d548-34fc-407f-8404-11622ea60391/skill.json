@@ -1,0 +1,14 @@
+{
+  "id": "ad29d548-34fc-407f-8404-11622ea60391",
+  "name": "my-performance",
+  "description": "指导前端性能分析、瓶颈定位、针对性优化、效果验证与性能回归防护。适用于首屏加载缓慢、页面卡顿、交互延迟、大数据量渲染、资源体积过大、重复请求、内存泄漏、长时间运行性能退化及性能专项评审等场景。重点防止未经测量盲目优化、过度缓存、无效记忆化、资源加载策略失控和以牺牲业务正确性换取性能收益。",
+  "source_type": "local",
+  "source_ref": null,
+  "source_subpath": null,
+  "source_revision": null,
+  "tags": [],
+  "content_hash": "bffd760606735d23081087c9c9fbc1126e5e5669c938e6d991706c4f01a5e85f",
+  "files": {
+    "SKILL.md": "e1c94c30dd391ab23911db5e7590bdb2a4366a4a7e4cc1f87b8ef94bf0835c0d"
+  }
+}

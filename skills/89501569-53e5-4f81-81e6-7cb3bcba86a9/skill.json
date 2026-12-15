@@ -1,0 +1,14 @@
+{
+  "id": "89501569-53e5-4f81-81e6-7cb3bcba86a9",
+  "name": "my-component-design",
+  "description": "指导前端组件的设计、拆分、组合、接口定义、状态管理、组件通信与复用治理。适用于新建组件、复杂组件开发、公共组件封装、组件重构、状态设计及组件间协作等场景。重点防止职责混乱、过度拆分、过早抽象、接口膨胀、状态重复、隐式耦合和副作用失控。",
+  "source_type": "local",
+  "source_ref": null,
+  "source_subpath": null,
+  "source_revision": null,
+  "tags": [],
+  "content_hash": "2133ba48d60da1b1250c6ecf079b6c87f7abdfb1c7211e8b3678bf2bc513f9fa",
+  "files": {
+    "SKILL.md": "2eb6bb8540e7a91c76da74c430a25c477f06c4ac77414d3de71c2b2f2a67d9a0"
+  }
+}

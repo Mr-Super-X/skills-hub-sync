@@ -187,6 +187,20 @@
         "SKILL.md": "2befe7fc55bcadaa3d97dd9e8efeb633d2561c0ebe74c5a8b17c4d9e7e4520b3"
       }
     },
+    "36807b92-cf14-4a08-b58f-21390b632e13": {
+      "id": "36807b92-cf14-4a08-b58f-21390b632e13",
+      "name": "my-ux-interaction",
+      "description": "指导前端交互行为设计、用户操作反馈、表单交互、搜索筛选、分页、弹窗、异步状态、异常恢复及交互一致性。适用于新增或修改页面交互、业务操作流程、数据展示、表单提交及用户体验优化等场景。重点防止正常路径之外的状态遗漏、重复提交、操作无反馈、状态丢失、异步竞态、异常不可恢复和交互行为不一致。",
+      "source_type": "local",
+      "source_ref": null,
+      "source_subpath": null,
+      "source_revision": null,
+      "tags": [],
+      "content_hash": "61775ca486f3816433439f4ad9febc6f1746f5b98f7db1ac235a32a523a2508e",
+      "files": {
+        "SKILL.md": "dc2baef252d701796fd2429d730a5a2d0f789f466bee385abebc7d705db471dd"
+      }
+    },
     "39516860-a50f-433e-965b-c1f3ba0ef471": {
       "id": "39516860-a50f-433e-965b-c1f3ba0ef471",
       "name": "executing-plans",
@@ -287,6 +301,20 @@
         "SKILL.md": "8db5a922b242dd4e1bf824cb91c13b3e8d8e8a86d6ceaf7f0774eb9cce909d65"
       }
     },
+    "4d5ef39e-0028-4813-a877-583ca0aef1d1": {
+      "id": "4d5ef39e-0028-4813-a877-583ca0aef1d1",
+      "name": "my-page-development",
+      "description": "指导前端页面的结构设计、布局规划、骨架实现、分阶段开发与页面验收。适用于新建页面、页面改版、复杂布局、业务表单、管理后台、移动端页面及数据大屏等场景。重点防止页面结构不合理、信息层级混乱、未经布局确认直接实现细节，以及一次性开发导致的大规模返工。",
+      "source_type": "local",
+      "source_ref": null,
+      "source_subpath": null,
+      "source_revision": null,
+      "tags": [],
+      "content_hash": "3d2537cfc1da094221951bc4f93b203cf2348f1afdd17567225db04e7592ae03",
+      "files": {
+        "SKILL.md": "924711927cd059dd932c905bc5fc3cf8cf073108567a2d75076fe20725e7f300"
+      }
+    },
     "52692091-d5b0-4372-a1d6-1e7fdbca6437": {
       "id": "52692091-d5b0-4372-a1d6-1e7fdbca6437",
       "name": "my-commit-standard",
@@ -301,6 +329,20 @@
         "SKILL.md": "0e2503858d27408ebc5c87a5a105fe5ae9f6cc5996371de03a299eb5e93dee7b"
       }
     },
+    "5dacfbdc-e917-446d-81dd-684d6d13c691": {
+      "id": "5dacfbdc-e917-446d-81dd-684d6d13c691",
+      "name": "my-frontend-architecture",
+      "description": "指导前端架构分析、设计、模块划分、目录组织、依赖治理与渐进式演进。适用于新项目初始化、复杂业务模块开发、架构评审、跨模块功能设计、公共能力抽取及架构重构等场景。重点防止职责混乱、模块耦合、循环依赖、状态失控、过度抽象、架构不一致和无必要的大规模重构。",
+      "source_type": "local",
+      "source_ref": null,
+      "source_subpath": null,
+      "source_revision": null,
+      "tags": [],
+      "content_hash": "7fdadf43dbf72aa1b12fd7e610060eb704bf7ef94e1fab2896953c8f0b1662d7",
+      "files": {
+        "SKILL.md": "e74ab1c26764a60df6cac0d3ca0d018e716be79153b6bbbbf535df740fa9045b"
+      }
+    },
     "6bb736e7-4a52-4091-baa5-29485d24de34": {
       "id": "6bb736e7-4a52-4091-baa5-29485d24de34",
       "name": "my-frontend",
@@ -310,9 +352,9 @@
       "source_subpath": null,
       "source_revision": null,
       "tags": [],
-      "content_hash": "7a0b59b5fce570a478053b65fb5205bd2a2193b6d857a41abeba5bd5e63b8393",
+      "content_hash": "343c7d68b5095e60daafcd31a9e06772c919241dd80648875be88259582a6c14",
       "files": {
-        "SKILL.md": "b0184f4cb0105004803bb2839f665b31978784eb30cee75010367476cd9849e4"
+        "SKILL.md": "e3afee602be27ffd87b275e3dc551eb8399c71be52115e00e71762d2db4350c2"
       }
     },
     "6bbdeadf-5a96-4694-bfab-85e93fc5c910": {
@@ -407,6 +449,20 @@
         "writing-good-tests.md": "51471c853306ff92ca8bb41dcaea05f31c0e46b03651f8f3c99754b7172f4ae1"
       }
     },
+    "89501569-53e5-4f81-81e6-7cb3bcba86a9": {
+      "id": "89501569-53e5-4f81-81e6-7cb3bcba86a9",
+      "name": "my-component-design",
+      "description": "指导前端组件的设计、拆分、组合、接口定义、状态管理、组件通信与复用治理。适用于新建组件、复杂组件开发、公共组件封装、组件重构、状态设计及组件间协作等场景。重点防止职责混乱、过度拆分、过早抽象、接口膨胀、状态重复、隐式耦合和副作用失控。",
+      "source_type": "local",
+      "source_ref": null,
+      "source_subpath": null,
+      "source_revision": null,
+      "tags": [],
+      "content_hash": "2133ba48d60da1b1250c6ecf079b6c87f7abdfb1c7211e8b3678bf2bc513f9fa",
+      "files": {
+        "SKILL.md": "2eb6bb8540e7a91c76da74c430a25c477f06c4ac77414d3de71c2b2f2a67d9a0"
+      }
+    },
     "8abb993a-dfe5-45a3-a3ab-e19fbb0cbb43": {
       "id": "8abb993a-dfe5-45a3-a3ab-e19fbb0cbb43",
       "name": "using-superpowers",
@@ -455,6 +511,20 @@
       "content_hash": "8169194e36c561fe4ac0150b854be0c9fc44d916907e3bd61c020331ef0f4d32",
       "files": {
         "SKILL.md": "f71503f423561eeb5567ae8ee41e4363c85fd3970a8feaeac2c2b18309596bab"
+      }
+    },
+    "ad29d548-34fc-407f-8404-11622ea60391": {
+      "id": "ad29d548-34fc-407f-8404-11622ea60391",
+      "name": "my-performance",
+      "description": "指导前端性能分析、瓶颈定位、针对性优化、效果验证与性能回归防护。适用于首屏加载缓慢、页面卡顿、交互延迟、大数据量渲染、资源体积过大、重复请求、内存泄漏、长时间运行性能退化及性能专项评审等场景。重点防止未经测量盲目优化、过度缓存、无效记忆化、资源加载策略失控和以牺牲业务正确性换取性能收益。",
+      "source_type": "local",
+      "source_ref": null,
+      "source_subpath": null,
+      "source_revision": null,
+      "tags": [],
+      "content_hash": "bffd760606735d23081087c9c9fbc1126e5e5669c938e6d991706c4f01a5e85f",
+      "files": {
+        "SKILL.md": "e1c94c30dd391ab23911db5e7590bdb2a4366a4a7e4cc1f87b8ef94bf0835c0d"
       }
     },
     "bcfe8b2e-6950-4a35-ac67-7bdad260aa67": {

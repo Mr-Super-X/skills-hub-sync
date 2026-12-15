@@ -1,0 +1,14 @@
+{
+  "id": "36807b92-cf14-4a08-b58f-21390b632e13",
+  "name": "my-ux-interaction",
+  "description": "指导前端交互行为设计、用户操作反馈、表单交互、搜索筛选、分页、弹窗、异步状态、异常恢复及交互一致性。适用于新增或修改页面交互、业务操作流程、数据展示、表单提交及用户体验优化等场景。重点防止正常路径之外的状态遗漏、重复提交、操作无反馈、状态丢失、异步竞态、异常不可恢复和交互行为不一致。",
+  "source_type": "local",
+  "source_ref": null,
+  "source_subpath": null,
+  "source_revision": null,
+  "tags": [],
+  "content_hash": "61775ca486f3816433439f4ad9febc6f1746f5b98f7db1ac235a32a523a2508e",
+  "files": {
+    "SKILL.md": "dc2baef252d701796fd2429d730a5a2d0f789f466bee385abebc7d705db471dd"
+  }
+}
