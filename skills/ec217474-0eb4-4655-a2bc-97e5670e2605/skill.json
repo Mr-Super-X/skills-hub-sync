@@ -1,0 +1,14 @@
+{
+  "id": "ec217474-0eb4-4655-a2bc-97e5670e2605",
+  "name": "my-css-style",
+  "description": "指导前端页面布局设计、样式编写、修改、重构与排障。遵循骨架先行、职责明确、低权重、受控层叠、精确声明和最小影响原则，使样式行为可预测、可维护、可扩展。适用于 CSS、SCSS、Less、CSS Modules、Scoped CSS、Tailwind CSS、CSS-in-JS 及组件库样式定制，重点防止页面结构返工、层叠失控、选择器权重膨胀、全局污染、缩写属性意外重置及组件间样式冲突。",
+  "source_type": "local",
+  "source_ref": null,
+  "source_subpath": null,
+  "source_revision": null,
+  "tags": [],
+  "content_hash": "be6ba239fb6e95ee16bd8917e16c6a4c6b5e25fb90372dad5e3b89b2c54518d4",
+  "files": {
+    "SKILL.md": "d68ded2d2e57a13c66f79400f884cf71f453f46467496ab86bc0355407c26f26"
+  }
+}
