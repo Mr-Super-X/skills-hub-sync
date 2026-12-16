@@ -1,13 +1,13 @@
 {
   "id": "cf402c47-5a0a-48f1-bebb-38baeded205b",
   "name": "my-debugging",
-  "description": "调试与根因排查规范。当遇到 Bug、报错堆栈、测试失败、页面白屏、接口偶发失败、构建报错、样式错乱、行为与预期不符、\"时好时坏\"，或用户反馈\"还是不行\"\"又报错了\"、同一问题反复修不好、需要加临时调试日志/插桩、排查 AI 代理或生成代码失败时使用。",
+  "description": "指导缺陷复现、证据收集、根因定位、假设验证、诊断插桩及修复防循环。适用于报错、测试失败、页面异常、接口故障、构建失败、偶发问题、反复修复无效及 AI 代理执行异常等场景。",
   "source_type": "local",
   "source_ref": null,
   "source_subpath": null,
   "source_revision": null,
   "tags": [],
-  "content_hash": "1bfcf2db5ad93196ad8bbbfad07e53a2a4ae2dc521d3d0de545bb0ab040b5462",
+  "content_hash": "c459205343a32c40fbe9b8a58a56c4ff2ba31c72d06b948f109f323ec75c6fc3",
   "files": {
     "SKILL.md": "5b74b583982c75c71a6e6cd7f729897582249d104fb070bcd755b957134d2e49"
   }

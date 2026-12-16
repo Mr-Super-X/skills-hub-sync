@@ -1,13 +1,13 @@
 {
   "id": "f3a2881b-f20b-4cfa-bd97-22f08fa16497",
   "name": "my-dependencies",
-  "description": "外部信息检索与依赖引入前的验证规范——包名必须经真实注册表确认，依赖必须经过必要性、安全性、传递影响和版本锁定检查。当涉及第三方库 API、CLI 参数、不确定接口签名、或考虑新增/修改依赖时使用。",
+  "description": "指导第三方 API、框架行为、CLI 参数及外部依赖的查证、选型、安全审查和版本管理。适用于外部技术信息核实、依赖新增、升级、替换及 MCP 服务接入，防止虚构依赖、不兼容用法和供应链风险。",
   "source_type": "local",
   "source_ref": null,
   "source_subpath": null,
   "source_revision": null,
   "tags": [],
-  "content_hash": "8457f6a6ef4769b974d02f79651699528a7acd6ddac68a3a054f6478358bdd3d",
+  "content_hash": "d90e3752c5217be79f2a72e3d037ef42ba1a06d78df2a17ff84f2c0253faba84",
   "files": {
     "SKILL.md": "bba942b59c91e7f5a6eb2c42031c64c60ac8821b91160eea135855d057884197"
   }

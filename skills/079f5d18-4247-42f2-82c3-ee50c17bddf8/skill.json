@@ -1,13 +1,13 @@
 {
   "id": "079f5d18-4247-42f2-82c3-ee50c17bddf8",
   "name": "my-comments",
-  "description": "Use when 新增或修改任何代码，或编写、维护、审查代码注释、JSDoc 或 TODO。",
+  "description": "指导代码注释、JSDoc、API 文档及 TODO 的编写、维护和审查。强调信息增量、业务意图、设计取舍、契约说明及注释与实现同步，避免无意义、过时或虚构的注释。",
   "source_type": "local",
   "source_ref": null,
   "source_subpath": null,
   "source_revision": null,
   "tags": [],
-  "content_hash": "291310efb3e1b545b40d66c950cb3b1ecf9c8354b7c31f5d866a7d82c62df94e",
+  "content_hash": "5ca8c7e45f83c4a7c078ff512c880cc4f888356eb879721c20458186409497aa",
   "files": {
     "SKILL.md": "6db5ef4357bd8e6bf61c073e311c0b3651ff68116166cdae6ffa0a66c2f069d0"
   }

@@ -1,0 +1,14 @@
+{
+  "id": "1f1dc9ff-f060-412a-b87d-f5f299bcee02",
+  "name": "my-testing-workflow",
+  "description": "指导企业项目的需求可测试性分析、测试设计、功能验证、缺陷验证、变更影响分析、回归测试及交付验收。适用于功能开发、行为变更、缺陷修复、代码重构、独立测试、真实 UI 与接口数据验证等场景。融合开发自测与专业 QA 测试实践，重点确保需求与验收条件明确、业务结果正确、直接及间接影响得到充分回归、测试结论真实且可追溯。",
+  "source_type": "local",
+  "source_ref": null,
+  "source_subpath": null,
+  "source_revision": null,
+  "tags": [],
+  "content_hash": "b53582952cc5969137fc58143a9483f9fa3e0b9964dc8d46f870c825ec63850f",
+  "files": {
+    "SKILL.md": "8d40aa51593bf42bf74354aa2e2954dc3308fb7b41e6017493839526dfd8e17d"
+  }
+}

@@ -1,13 +1,13 @@
 {
   "id": "6bb736e7-4a52-4091-baa5-29485d24de34",
   "name": "my-frontend",
-  "description": "Use when 开发、修改或审查前端代码，包括页面、组件、表单、异步 UI、路由、客户端状态、React、Vue、Nuxt、TypeScript 前端逻辑和前端交付自检。",
+  "description": "指导前端通用编码实现与代码审查，适用于 JavaScript、TypeScript、React、Vue 及相关生态。重点保障类型安全、渲染正确性、响应式行为、框架 API 使用、副作用管理和资源生命周期。涉及前端代码新增、修改、重构或审查时加载；纯样式修改、纯设计分析及不涉及前端代码实现的任务无需调用。",
   "source_type": "local",
   "source_ref": null,
   "source_subpath": null,
   "source_revision": null,
   "tags": [],
-  "content_hash": "343c7d68b5095e60daafcd31a9e06772c919241dd80648875be88259582a6c14",
+  "content_hash": "fa333be9f6ad492baf3a4d32bfd44864cdce9229d2f878a5bf6e240eab3b7c91",
   "files": {
     "SKILL.md": "e3afee602be27ffd87b275e3dc551eb8399c71be52115e00e71762d2db4350c2"
   }

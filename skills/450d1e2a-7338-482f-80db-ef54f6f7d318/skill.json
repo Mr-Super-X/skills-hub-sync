@@ -1,13 +1,13 @@
 {
   "id": "450d1e2a-7338-482f-80db-ef54f6f7d318",
   "name": "my-task-execution",
-  "description": "按任务复杂度与风险分级执行开发任务：快速任务直接做，标准任务先计划后分步验证，高风险任务先确认方案与回滚。开始任何开发任务、判断任务粒度、决定是否制定方案/调用子代理/升级确认时使用。",
+  "description": "指导工程任务分级、计划制定、分步实现、验证迭代与交付。适用于代码、配置、测试、脚本等工程产物的新增、修改、删除和修复任务，根据复杂度、影响范围和风险选择最小必要流程。",
   "source_type": "local",
   "source_ref": null,
   "source_subpath": null,
   "source_revision": null,
   "tags": [],
-  "content_hash": "703fef96e5a4e3f06df98048f4bfb30ae0f5f4c74c102f6b84762bd8edc9d179",
+  "content_hash": "3cae32b0706ee0af39b87bac608d8c266b22fd596dfa7e14b3bd8c517f01ceba",
   "files": {
     "SKILL.md": "42e2ca9be9fcd3ac1acfa939f495f5c46364a18bd93b7693ba935a39e3153c65"
   }

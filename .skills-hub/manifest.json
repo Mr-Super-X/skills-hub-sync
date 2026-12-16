@@ -19,13 +19,13 @@
     "079f5d18-4247-42f2-82c3-ee50c17bddf8": {
       "id": "079f5d18-4247-42f2-82c3-ee50c17bddf8",
       "name": "my-comments",
-      "description": "Use when 新增或修改任何代码，或编写、维护、审查代码注释、JSDoc 或 TODO。",
+      "description": "指导代码注释、JSDoc、API 文档及 TODO 的编写、维护和审查。强调信息增量、业务意图、设计取舍、契约说明及注释与实现同步，避免无意义、过时或虚构的注释。",
       "source_type": "local",
       "source_ref": null,
       "source_subpath": null,
       "source_revision": null,
       "tags": [],
-      "content_hash": "291310efb3e1b545b40d66c950cb3b1ecf9c8354b7c31f5d866a7d82c62df94e",
+      "content_hash": "5ca8c7e45f83c4a7c078ff512c880cc4f888356eb879721c20458186409497aa",
       "files": {
         "SKILL.md": "6db5ef4357bd8e6bf61c073e311c0b3651ff68116166cdae6ffa0a66c2f069d0"
       }
@@ -47,15 +47,29 @@
     "13b3fef4-9c10-4aec-b01a-8f95c45af49a": {
       "id": "13b3fef4-9c10-4aec-b01a-8f95c45af49a",
       "name": "my-requirements-design",
-      "description": "分析软件需求、梳理业务流程与约束、评估现有系统，并设计可落地的技术方案。适用于新功能开发、复杂需求、系统建设、架构调整、技术改造及方案评审。",
+      "description": "指导业务需求分析、现有系统调研、需求澄清、技术方案设计、风险评估及验收标准制定。适用于复杂需求、新模块建设、系统设计、架构调整、技术改造和方案评审。",
       "source_type": "local",
       "source_ref": null,
       "source_subpath": null,
       "source_revision": null,
       "tags": [],
-      "content_hash": "0535ab4a5d16dacef172f48df50a1e85b6fc01344935c690ec25eb8603fba14e",
+      "content_hash": "0684a3bfb3994580442ae3c8da4e27d7170b5a2b76edfced15b49073b9671c22",
       "files": {
         "SKILL.md": "aedf733cc4c519d45f41990e9e8b1575c85c1830ea2430a81bedfd0d988f185c"
+      }
+    },
+    "1f1dc9ff-f060-412a-b87d-f5f299bcee02": {
+      "id": "1f1dc9ff-f060-412a-b87d-f5f299bcee02",
+      "name": "my-testing-workflow",
+      "description": "指导企业项目的需求可测试性分析、测试设计、功能验证、缺陷验证、变更影响分析、回归测试及交付验收。适用于功能开发、行为变更、缺陷修复、代码重构、独立测试、真实 UI 与接口数据验证等场景。融合开发自测与专业 QA 测试实践，重点确保需求与验收条件明确、业务结果正确、直接及间接影响得到充分回归、测试结论真实且可追溯。",
+      "source_type": "local",
+      "source_ref": null,
+      "source_subpath": null,
+      "source_revision": null,
+      "tags": [],
+      "content_hash": "b53582952cc5969137fc58143a9483f9fa3e0b9964dc8d46f870c825ec63850f",
+      "files": {
+        "SKILL.md": "8d40aa51593bf42bf74354aa2e2954dc3308fb7b41e6017493839526dfd8e17d"
       }
     },
     "1f968389-cd2a-4f96-953f-834e872cd2d4": {
@@ -248,13 +262,13 @@
     "450d1e2a-7338-482f-80db-ef54f6f7d318": {
       "id": "450d1e2a-7338-482f-80db-ef54f6f7d318",
       "name": "my-task-execution",
-      "description": "按任务复杂度与风险分级执行开发任务：快速任务直接做，标准任务先计划后分步验证，高风险任务先确认方案与回滚。开始任何开发任务、判断任务粒度、决定是否制定方案/调用子代理/升级确认时使用。",
+      "description": "指导工程任务分级、计划制定、分步实现、验证迭代与交付。适用于代码、配置、测试、脚本等工程产物的新增、修改、删除和修复任务，根据复杂度、影响范围和风险选择最小必要流程。",
       "source_type": "local",
       "source_ref": null,
       "source_subpath": null,
       "source_revision": null,
       "tags": [],
-      "content_hash": "703fef96e5a4e3f06df98048f4bfb30ae0f5f4c74c102f6b84762bd8edc9d179",
+      "content_hash": "3cae32b0706ee0af39b87bac608d8c266b22fd596dfa7e14b3bd8c517f01ceba",
       "files": {
         "SKILL.md": "42e2ca9be9fcd3ac1acfa939f495f5c46364a18bd93b7693ba935a39e3153c65"
       }
@@ -346,13 +360,13 @@
     "6bb736e7-4a52-4091-baa5-29485d24de34": {
       "id": "6bb736e7-4a52-4091-baa5-29485d24de34",
       "name": "my-frontend",
-      "description": "Use when 开发、修改或审查前端代码，包括页面、组件、表单、异步 UI、路由、客户端状态、React、Vue、Nuxt、TypeScript 前端逻辑和前端交付自检。",
+      "description": "指导前端通用编码实现与代码审查，适用于 JavaScript、TypeScript、React、Vue 及相关生态。重点保障类型安全、渲染正确性、响应式行为、框架 API 使用、副作用管理和资源生命周期。涉及前端代码新增、修改、重构或审查时加载；纯样式修改、纯设计分析及不涉及前端代码实现的任务无需调用。",
       "source_type": "local",
       "source_ref": null,
       "source_subpath": null,
       "source_revision": null,
       "tags": [],
-      "content_hash": "343c7d68b5095e60daafcd31a9e06772c919241dd80648875be88259582a6c14",
+      "content_hash": "fa333be9f6ad492baf3a4d32bfd44864cdce9229d2f878a5bf6e240eab3b7c91",
       "files": {
         "SKILL.md": "e3afee602be27ffd87b275e3dc551eb8399c71be52115e00e71762d2db4350c2"
       }
@@ -567,13 +581,13 @@
     "cf402c47-5a0a-48f1-bebb-38baeded205b": {
       "id": "cf402c47-5a0a-48f1-bebb-38baeded205b",
       "name": "my-debugging",
-      "description": "调试与根因排查规范。当遇到 Bug、报错堆栈、测试失败、页面白屏、接口偶发失败、构建报错、样式错乱、行为与预期不符、\"时好时坏\"，或用户反馈\"还是不行\"\"又报错了\"、同一问题反复修不好、需要加临时调试日志/插桩、排查 AI 代理或生成代码失败时使用。",
+      "description": "指导缺陷复现、证据收集、根因定位、假设验证、诊断插桩及修复防循环。适用于报错、测试失败、页面异常、接口故障、构建失败、偶发问题、反复修复无效及 AI 代理执行异常等场景。",
       "source_type": "local",
       "source_ref": null,
       "source_subpath": null,
       "source_revision": null,
       "tags": [],
-      "content_hash": "1bfcf2db5ad93196ad8bbbfad07e53a2a4ae2dc521d3d0de545bb0ab040b5462",
+      "content_hash": "c459205343a32c40fbe9b8a58a56c4ff2ba31c72d06b948f109f323ec75c6fc3",
       "files": {
         "SKILL.md": "5b74b583982c75c71a6e6cd7f729897582249d104fb070bcd755b957134d2e49"
       }
@@ -581,13 +595,13 @@
     "cfab444e-8440-4916-bfc7-08aafe67263a": {
       "id": "cfab444e-8440-4916-bfc7-08aafe67263a",
       "name": "my-delivery-checklist",
-      "description": "交付前的自检门禁与交付报告格式——逐项区分已通过/未通过/未执行，要求可复现的验证证据。当完成任务准备交付、汇报工作结果、或被要求总结变更时使用。",
+      "description": "指导工程任务交付前的最终自检、验证证据审查、交付状态判定与结果报告。适用于代码、配置、测试、脚本等工程产物修改后的交付，确保结果真实、可验证、可追溯。",
       "source_type": "local",
       "source_ref": null,
       "source_subpath": null,
       "source_revision": null,
       "tags": [],
-      "content_hash": "1b64bd46f2d6a6feec18299580b08edcf929b21cdd3afdf1e051b9728e519071",
+      "content_hash": "a8d7ed5abf069d5f6741faa19d0b7b6341f0e20e3d4ee6dec68cab2e15239334",
       "files": {
         "SKILL.md": "a6ebe0d9e78ecbefa1847ecb2152142769b34aa348373be948efaab947302279"
       }
@@ -687,13 +701,13 @@
     "f3a2881b-f20b-4cfa-bd97-22f08fa16497": {
       "id": "f3a2881b-f20b-4cfa-bd97-22f08fa16497",
       "name": "my-dependencies",
-      "description": "外部信息检索与依赖引入前的验证规范——包名必须经真实注册表确认，依赖必须经过必要性、安全性、传递影响和版本锁定检查。当涉及第三方库 API、CLI 参数、不确定接口签名、或考虑新增/修改依赖时使用。",
+      "description": "指导第三方 API、框架行为、CLI 参数及外部依赖的查证、选型、安全审查和版本管理。适用于外部技术信息核实、依赖新增、升级、替换及 MCP 服务接入，防止虚构依赖、不兼容用法和供应链风险。",
       "source_type": "local",
       "source_ref": null,
       "source_subpath": null,
       "source_revision": null,
       "tags": [],
-      "content_hash": "8457f6a6ef4769b974d02f79651699528a7acd6ddac68a3a054f6478358bdd3d",
+      "content_hash": "d90e3752c5217be79f2a72e3d037ef42ba1a06d78df2a17ff84f2c0253faba84",
       "files": {
         "SKILL.md": "bba942b59c91e7f5a6eb2c42031c64c60ac8821b91160eea135855d057884197"
       }
