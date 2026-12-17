@@ -332,9 +332,9 @@
       "source_subpath": null,
       "source_revision": null,
       "tags": [],
-      "content_hash": "3d2537cfc1da094221951bc4f93b203cf2348f1afdd17567225db04e7592ae03",
+      "content_hash": "17a875177c1be94b599f84b4515016111d05a766334a81d8999091198e535e3e",
       "files": {
-        "SKILL.md": "924711927cd059dd932c905bc5fc3cf8cf073108567a2d75076fe20725e7f300"
+        "SKILL.md": "d203db3d7226be1a3ac02437e6c49b8ef8080e321c4d0eb040db5edd9bd92ed2"
       }
     },
     "52692091-d5b0-4372-a1d6-1e7fdbca6437": {
@@ -360,9 +360,11 @@
       "source_subpath": null,
       "source_revision": null,
       "tags": [],
-      "content_hash": "7fdadf43dbf72aa1b12fd7e610060eb704bf7ef94e1fab2896953c8f0b1662d7",
+      "content_hash": "366b8961d6455061cac20eb944b679cb0e8bdee35c9772f4750f763d077d82fa",
       "files": {
-        "SKILL.md": "e74ab1c26764a60df6cac0d3ca0d018e716be79153b6bbbbf535df740fa9045b"
+        "SKILL.md": "86abe186747a1a128c146e8cf3d64aea1b0b478fb2027e19bda26892bd4de4c1",
+        "references/dependency-boundaries.md": "f403b6a94247193de416b42bc3e691c563fe75f517b46f1c0e0f86a786586e3d",
+        "references/staged-migration.md": "ce752950ae05bca576a82694b37891cedee6a7cd7ad10e565dd420cadd7eb84a"
       }
     },
     "6362238e-e786-4ca5-959a-b944632fd22c": {
@@ -511,9 +513,11 @@
       "source_subpath": null,
       "source_revision": null,
       "tags": [],
-      "content_hash": "2133ba48d60da1b1250c6ecf079b6c87f7abdfb1c7211e8b3678bf2bc513f9fa",
+      "content_hash": "f94dfa0b10298dbef1c8ecae27074581c0708b551449e7d840e601c1c9f6c465",
       "files": {
-        "SKILL.md": "2eb6bb8540e7a91c76da74c430a25c477f06c4ac77414d3de71c2b2f2a67d9a0"
+        "SKILL.md": "50bbd1c499211a57223c2e7daf10931f5d79aaade2b52555acf852b22519f6f2",
+        "references/public-component-compatibility.md": "8fe766bf1c3aa1ef0915dfc7180d77a19df34fa2c9fdd7e1559472f6511dc285",
+        "references/state-and-lifecycle.md": "71af28e899a92922895058f1a8aa403b1e72a695b206ce8dbcfabbc074d76d59"
       }
     },
     "8abb993a-dfe5-45a3-a3ab-e19fbb0cbb43": {
@@ -718,9 +722,13 @@
       "source_subpath": null,
       "source_revision": null,
       "tags": [],
-      "content_hash": "be6ba239fb6e95ee16bd8917e16c6a4c6b5e25fb90372dad5e3b89b2c54518d4",
+      "content_hash": "b64628d946e6a269d8e4ea46be8070895bd2c31f3a0d3d8ff48ed45ad0d00b4b",
       "files": {
-        "SKILL.md": "d68ded2d2e57a13c66f79400f884cf71f453f46467496ab86bc0355407c26f26"
+        "SKILL.md": "1a031dee703cdc0a8c6f17589d817e99b9dd0a0a2853e10f48c7d0498cb13153",
+        "references/cascade-and-overrides.md": "fc3e5a5cd905890e2f1fa20f7054e2b2a0e00c0d5480642e9cd57f464939b7fd",
+        "references/declarations-and-side-effects.md": "118a61e7942239be6ac530da1380ecc05996438798129c07f84a66960c67571f",
+        "references/layout-and-responsive.md": "a1530f6cffc1589ba5f468045b298e325ac3db428aa715ee769bb8a6214d8f51",
+        "references/stack-adaptation.md": "b6858f412e57377619be6ab14828da9c0780762c7cda955337ba99122ce412ea"
       }
     },
     "f31cba2c-7d3f-40a8-b991-7988463cf3c9": {

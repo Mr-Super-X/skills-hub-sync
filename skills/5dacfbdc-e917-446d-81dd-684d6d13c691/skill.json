@@ -7,8 +7,10 @@
   "source_subpath": null,
   "source_revision": null,
   "tags": [],
-  "content_hash": "7fdadf43dbf72aa1b12fd7e610060eb704bf7ef94e1fab2896953c8f0b1662d7",
+  "content_hash": "366b8961d6455061cac20eb944b679cb0e8bdee35c9772f4750f763d077d82fa",
   "files": {
-    "SKILL.md": "e74ab1c26764a60df6cac0d3ca0d018e716be79153b6bbbbf535df740fa9045b"
+    "SKILL.md": "86abe186747a1a128c146e8cf3d64aea1b0b478fb2027e19bda26892bd4de4c1",
+    "references/dependency-boundaries.md": "f403b6a94247193de416b42bc3e691c563fe75f517b46f1c0e0f86a786586e3d",
+    "references/staged-migration.md": "ce752950ae05bca576a82694b37891cedee6a7cd7ad10e565dd420cadd7eb84a"
   }
 }
