@@ -1,0 +1,17 @@
+{
+  "id": "e786f4f5-a7cb-475f-a92d-de89c3a7daa5",
+  "name": "archify-pr",
+  "description": "Explain git branch changes, diffs, and GitHub pull requests or GitLab merge requests with visual architecture, workflow, sequence, ERD, or lifecycle walkthroughs. When a pull request carries material architectural, flow, schema, or async-state changes, lightly offer optional Archify PR diagrams and their review benefit without forcing them; build and attach Camo-safe dual-theme story or static diagrams when the user agrees or explicitly asks. Requires the companion archify core Skill.",
+  "source_type": "git",
+  "source_ref": "https://github.com/tt-a1i/archify",
+  "source_subpath": "archify-pr",
+  "source_revision": "694919b8b402137380e97b4f65f0f9ae244cf622",
+  "tags": [],
+  "content_hash": "5fee05ca01d4ec24c3f3ed0da136e8f98b360297b394811448d645aa3cfc0124",
+  "files": {
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "SKILL.md": "0c411bb740c54603ced5f35da2b3890cfbba278f342d78d1c4366ca96b03ed4f",
+    "bin/archify-pr.mjs": "b2d5f6549373fa59a3ca4da98ef10d9a37c8761dd0f330dd4c20a6a573d88546",
+    "references/pr-workflow.md": "dc671e0210f8bee9409c6453ab2b06ad80612753d1e4e4a0efe83fc85abcff5f"
+  }
+}
