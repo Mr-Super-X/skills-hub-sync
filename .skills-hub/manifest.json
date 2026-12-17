@@ -25,9 +25,9 @@
       "source_subpath": null,
       "source_revision": null,
       "tags": [],
-      "content_hash": "5ca8c7e45f83c4a7c078ff512c880cc4f888356eb879721c20458186409497aa",
+      "content_hash": "7ddc1e8ac2afdc0e45572e0005655427d801a3a6d2ef073eb8d6aaee76862bde",
       "files": {
-        "SKILL.md": "6db5ef4357bd8e6bf61c073e311c0b3651ff68116166cdae6ffa0a66c2f069d0"
+        "SKILL.md": "20c4af61e7643e0343a17c82d3bcffb04435d6cad969af1ec496ed18ce570f5c"
       }
     },
     "0f9b62b9-bf29-4067-8c8e-6fc36045fa3a": {
@@ -579,9 +579,13 @@
       "source_subpath": null,
       "source_revision": null,
       "tags": [],
-      "content_hash": "bffd760606735d23081087c9c9fbc1126e5e5669c938e6d991706c4f01a5e85f",
+      "content_hash": "4e667cd3827d22651a684efc04250b97280b5326c59af84717cd8b3102881864",
       "files": {
-        "SKILL.md": "e1c94c30dd391ab23911db5e7590bdb2a4366a4a7e4cc1f87b8ef94bf0835c0d"
+        "SKILL.md": "15197e098eff08575d18592d65545b4b2a66e0b80653b06b699ad62ba78d34d8",
+        "references/loading-network-cache.md": "dd99c011ea84136f9e352b35cd2a2426f1b29999fc4ad46fe98ce86c97beabcb",
+        "references/measurement-and-metrics.md": "f425ca4b81e1c5b8306159c41555555661e5880d1dae59c721cf3dd20a0221e9",
+        "references/memory-and-regression.md": "10797fd62a283b0dc86a0289747fcc3f3c8cb8f35312f22689c12efad6876bac",
+        "references/rendering-and-data.md": "25dd42872b0ff85d675575b40a13a59eac5426d921ffb05849488a99db5291cd"
       }
     },
     "bcfe8b2e-6950-4a35-ac67-7bdad260aa67": {
