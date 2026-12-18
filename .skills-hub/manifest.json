@@ -67,12 +67,12 @@
       "source_subpath": null,
       "source_revision": null,
       "tags": [],
-      "content_hash": "d446e32c8299e078288c3cb51cecfae95d030a191f11fb0f8b43dd630f9bd89a",
+      "content_hash": "07074599dfdba19215cfd56f7fd8dff563b8618e52427ef5dd3b9fbbad3d6235",
       "files": {
-        "SKILL.md": "965366667a507591c44df4a43f1d2d88a8f0ca1183e5974c63c2ea02793d56ac",
+        "SKILL.md": "36cd4b34697cd51b900f13c9354df1da0dd8406b2b421ad0f331399dfd12803d",
         "references/api-data-testing.md": "e68a6dde4488161ede670c86ec78c7b8d861ec5972bc230533be070ab74b5200",
-        "references/impact-analysis.md": "a21704a9654e2884d119109352cb972c88ea902de564c093893ef749b1de4b71",
-        "references/report-templates.md": "4ca3fc752b663ff19aa51f5fe87362dd19a686d192eb60ab357facf76791a22b",
+        "references/impact-analysis.md": "c5acc1d393ddc1dff3faafa6e37dcada06eadf8f68150154c503dfca1a025b89",
+        "references/report-templates.md": "7c1e3a9fc7b6a5d109b78e81b73ccda1fdd576e52038174ff708ea50289b2756",
         "references/test-design.md": "83b8a1c83cfc73aacb703534f9bb90c5b482c91601a250c578b8ba96732ef5b7",
         "references/ui-testing.md": "16400a46d95e96790f7fb122923b1cb692767ab4bc87bdecfc6be01d930e4693"
       }
@@ -276,9 +276,9 @@
       "source_subpath": null,
       "source_revision": null,
       "tags": [],
-      "content_hash": "b551beb88a6b37afaee7be9ead540014652f9f5e7acfa582badae3fa8cbccd1e",
+      "content_hash": "cb9305f206f329af270b947b833847615928c5f18877404be59911ec4e364767",
       "files": {
-        "SKILL.md": "f02c07a431b3dd3d189cc803663e87588fe7ceb8fc271c53789df297a2a72261"
+        "SKILL.md": "8664a36d0a3d0774bdf925720c14bb99f5e05f3abf5d083248b475d9de492e5b"
       }
     },
     "45124428-f8d0-446c-81f2-87f387bf4674": {
@@ -332,9 +332,9 @@
       "source_subpath": null,
       "source_revision": null,
       "tags": [],
-      "content_hash": "17a875177c1be94b599f84b4515016111d05a766334a81d8999091198e535e3e",
+      "content_hash": "bd611ee5be6611413fc46095a612e9475b129d927d22e5fc50645762a1f3cd1d",
       "files": {
-        "SKILL.md": "d203db3d7226be1a3ac02437e6c49b8ef8080e321c4d0eb040db5edd9bd92ed2"
+        "SKILL.md": "dc13225ed9db3bc4162428fc0a8d3ae03b50f5c5a635d4c71692f2658cca959b"
       }
     },
     "52692091-d5b0-4372-a1d6-1e7fdbca6437": {
@@ -407,9 +407,12 @@
       "source_subpath": null,
       "source_revision": null,
       "tags": [],
-      "content_hash": "370cb05fb353f392cdde48060941d3e62b95b6093eaee6f1c9b99e4175fcb961",
+      "content_hash": "6220ed5541e4b043ad020d8d031b3273897eec9cb7e4937e3d6e8a7a11dddfc1",
       "files": {
-        "SKILL.md": "ffcdc64c07d4f99fe61c62c3671491331c82efb69dabdbc74b5349fa894b39bf"
+        "SKILL.md": "cd814dfb99c36c8aa50a64e1297b9912d2315b13c45b31f96a15ff489bf3f0f7",
+        "references/react.md": "cb32fa33caef616841a38bd56420c949e39b572e59547708bea79d195a84cb96",
+        "references/vue-ecosystem.md": "ac373784c1abcb5769964f0cef31eb35b6fc9bb7d058729d68ab543a538c1b20",
+        "references/vue.md": "a021236ad57be88a185fe5f72ee7e1aaf0fd1b8edabbf8ee646a70058b4f7f4e"
       }
     },
     "6bbdeadf-5a96-4694-bfab-85e93fc5c910": {
@@ -449,16 +452,16 @@
       "source_subpath": null,
       "source_revision": null,
       "tags": [],
-      "content_hash": "ee6c5ff7f64bb828056f5a7db7060ec3af72301ca89b92c9bce3dc7bb18eae97",
+      "content_hash": "ab06620b9b9312eae05fea9f2ca917afa6f296d4e7da4cc0c928ed8cd4b94c8d",
       "files": {
-        "SKILL.md": "d19b50db56c16f71a09df5ba77758494f0beb4d251317feffbfdca4ae6050cc3",
+        "SKILL.md": "370e9d3dd9c696bc74575a14f217e60c7c36ef0d22704640951f0bb78cfde695",
         "evals/evals.json": "a6903abef4996ff883757dea4d0c07c1e973ec88e24b661211048d5502bbe7f1",
         "evals/validate_structure.py": "28f43a10744040d47bfa324fba8115ebd9ac781d63d2ea2dc74e6bdcb54dda5f",
         "references/contract-checklist.md": "130e0f049f6f5b1c50aab71f123e6dad47b715435ff6b51faf98b6d21e0f7a15",
         "references/environment-and-network.md": "1d2562c61a7a234b6dfb61392b0df72a6fc4f55baa06d1fd422fb5f550cfc0b2",
-        "references/report-template.md": "9aec65def3c85ce82eaf14ca33bdea3dd6c7d4d51463f8e301ecf55c89a84b2d",
+        "references/report-template.md": "7c56c33ee49c426b5e57a8d3df29e2982c1d7523319260cced8ecd6c450aab38",
         "references/troubleshooting.md": "87715191461f59a3eec16ca588bc14d96a8138e2a2a1509d0908f3c8e39521fb",
-        "references/verification.md": "cf0e4c9b03959994c15a510682bb3658f41e93fc2ac603df5ebf818901ad3dce"
+        "references/verification.md": "0bf3cd417f56cd69b31c2942ddeea59787149215cf66807a169bf410a260c6c0"
       }
     },
     "7ecd4e1a-c4c4-4ade-8a6e-2e5253d13a64": {
@@ -470,9 +473,9 @@
       "source_subpath": null,
       "source_revision": null,
       "tags": [],
-      "content_hash": "320dc4d82edb2a2f598a5aca0037da2cf89da9d2c4bcb6e6edc46208d17fb85f",
+      "content_hash": "b13b5c544c65fcb47e76bb26775544f923b436431f26ea9d800ef54bede10ff2",
       "files": {
-        "SKILL.md": "c1bc77ebc910d8e5daba61697d7639ef88be15f5b489dc1b2edf10e34450bbee"
+        "SKILL.md": "9be0ce98438afc3ec63e756cb36d943ff5c9a0e6bab41c825e7a10f6ce367aa4"
       }
     },
     "81187714-9707-4de7-8c66-dcc112a67179": {
@@ -1318,9 +1321,9 @@
       "source_subpath": null,
       "source_revision": null,
       "tags": [],
-      "content_hash": "852cabbc75cd5763510f35ecac4c5332c6a0f0f29752c49928c5a4f1c87b1bdd",
+      "content_hash": "0d740bd78aed5a1c3bfb028ddd7e9da00b79e342b0a203d85b780fb3e37ac893",
       "files": {
-        "SKILL.md": "367d64720decf6ee862d6543ceedb9eaef0aa1ab286a95449bc5d66de12c447a"
+        "SKILL.md": "93b79aeda2c04a018fc6126e9c4858f780c866832b1594a59fe4f4b8cf136d20"
       }
     },
     "cfab444e-8440-4916-bfc7-08aafe67263a": {
@@ -1332,9 +1335,9 @@
       "source_subpath": null,
       "source_revision": null,
       "tags": [],
-      "content_hash": "ebe718572649ce97fcb5fb662145d654de42da3bfdb3bb0a2becac24fe7605c6",
+      "content_hash": "6836e982141a1a01c3f4cd0c4994b44f72fea385826d68ddb5d545f1240f6ce4",
       "files": {
-        "SKILL.md": "008ceabd7fd9f592af4df96b032a9c505ff294eef091bb85fbdb692232aa693f"
+        "SKILL.md": "1afe82b8dbdde4324d8eba8e3c0f629e37a99009bc94c2dcd63d86dbf854b7d2"
       }
     },
     "cfc8838f-84e8-4134-9361-3a43b082b0ec": {
