@@ -7,9 +7,9 @@
   "source_subpath": null,
   "source_revision": null,
   "tags": [],
-  "content_hash": "ed6b8fc3aa8f5533fd4ad3635c3f84531574251dac7460a9eb0afd8ce8317022",
+  "content_hash": "9aa25de96299e8c56b95bdde8b896f71d4573a52e091436681e8157c2c18e3e8",
   "files": {
-    "SKILL.md": "2bb8b5f6eb9cd6a5f21e5bc284ae5c696ddb555a3eafee937093eacc473fb4c8",
+    "SKILL.md": "45a9cc23816ca2323f4c0a56803b4f995a0950292ef846f461136d3c7e76435b",
     "references/forms.md": "e4f6781c3ce0a18c0b78ed3d20af83e3ccabcc881a74fbbdc7c05ae1fe05ffe6",
     "references/lists-and-batch-actions.md": "93623566a013bf95f90776d7ae071f9aa15119f83f7ee839d04b3222c1d06c00",
     "references/navigation-and-overlays.md": "f0ce3da5fcb8b0711d5cc320ede4348f53de1661a6a5deb5b2f65f8c1edeacf5"

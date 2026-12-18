@@ -7,9 +7,9 @@
   "source_subpath": null,
   "source_revision": null,
   "tags": [],
-  "content_hash": "366b8961d6455061cac20eb944b679cb0e8bdee35c9772f4750f763d077d82fa",
+  "content_hash": "19bb607cbd14cd21d1cc5d706383cdb27e136245e35625113018ded0b22cc965",
   "files": {
-    "SKILL.md": "86abe186747a1a128c146e8cf3d64aea1b0b478fb2027e19bda26892bd4de4c1",
+    "SKILL.md": "de5c02bb52175b1325f60db8e3034010d4a17225a48f2d2b6e4d1f10c95ccc95",
     "references/dependency-boundaries.md": "f403b6a94247193de416b42bc3e691c563fe75f517b46f1c0e0f86a786586e3d",
     "references/staged-migration.md": "ce752950ae05bca576a82694b37891cedee6a7cd7ad10e565dd420cadd7eb84a"
   }

@@ -1,6 +1,6 @@
 ---
 name: my-frontend
-description: 编写、修改、重构或审查前端 JavaScript、TypeScript 及框架代码时使用，适用于 React、Vue 等技术栈，也适用于只读审查已有代码。实施时交付实际变更，审查时交付有定位和依据的发现。重点检查类型安全、数据边界、渲染、响应式行为、框架 API 和副作用。纯样式修改、纯设计分析及不涉及前端代码的任务无需加载。
+description: 用于编写、修改、重构或审查前端 JavaScript、TypeScript 及框架实现，包括只读代码审查。交付实际变更或可定位的发现，重点核对类型、数据边界、渲染、响应式和副作用。纯样式、静态文本及不涉及前端实现的设计工作按对应任务处理。
 ---
 
 # 前端通用编码规范
@@ -105,7 +105,7 @@ type AsyncState<T> =
 
 优先使用项目已有类型检查、lint 和相关测试验证适用约束。
 
-涉及工程产物修改时，实施流程遵循 `my-task-execution`，最终交付检查遵循 `my-delivery-checklist`。已完成且仍然有效的验证结果可以复用。
+涉及工程产物修改时，实施流程遵循 `my-task-execution`，最终交付按全局触发条件选择是否使用 `my-delivery-checklist`。已完成且仍然有效的验证结果可以复用。
 
 ## 7. 职责边界
 
@@ -118,7 +118,7 @@ type AsyncState<T> =
 - 操作流程、页面状态及交互反馈：`my-ux-interaction`
 - 接口契约、请求处理及联调：`my-fe-be-integration`
 - 性能测量、优化决策及效果验证：`my-performance`
-- 外部依赖与版本验证：`my-dependencies`
+- 依赖选型、变更或专项兼容性、来源及安全核查：按全局触发条件使用 `my-dependencies`
 - 调试与根因定位：`my-debugging`
 
 仅在任务实际涉及对应专项职责时补充加载相关 Skill，不机械加载全部前端规范。

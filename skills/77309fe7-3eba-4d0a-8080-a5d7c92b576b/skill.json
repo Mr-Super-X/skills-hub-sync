@@ -7,9 +7,9 @@
   "source_subpath": null,
   "source_revision": null,
   "tags": [],
-  "content_hash": "ab06620b9b9312eae05fea9f2ca917afa6f296d4e7da4cc0c928ed8cd4b94c8d",
+  "content_hash": "3124ebe47655720446f59ee9650948dd6637c22bae05230551a8de463fda7439",
   "files": {
-    "SKILL.md": "370e9d3dd9c696bc74575a14f217e60c7c36ef0d22704640951f0bb78cfde695",
+    "SKILL.md": "bd9209389fa07575c84d92725cf7ac75a5de7c2009803df51fc31aa024d591e5",
     "evals/evals.json": "a6903abef4996ff883757dea4d0c07c1e973ec88e24b661211048d5502bbe7f1",
     "evals/validate_structure.py": "28f43a10744040d47bfa324fba8115ebd9ac781d63d2ea2dc74e6bdcb54dda5f",
     "references/contract-checklist.md": "130e0f049f6f5b1c50aab71f123e6dad47b715435ff6b51faf98b6d21e0f7a15",

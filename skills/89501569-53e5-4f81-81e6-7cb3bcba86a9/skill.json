@@ -7,9 +7,9 @@
   "source_subpath": null,
   "source_revision": null,
   "tags": [],
-  "content_hash": "f94dfa0b10298dbef1c8ecae27074581c0708b551449e7d840e601c1c9f6c465",
+  "content_hash": "ed054762fb3a5195a6d0f9b9f948e6db06abfa16782fdde1d6a502cf5650d676",
   "files": {
-    "SKILL.md": "50bbd1c499211a57223c2e7daf10931f5d79aaade2b52555acf852b22519f6f2",
+    "SKILL.md": "44868447e1e842a9982790e1bf5a9f90ffe8e9039017a5b169ace76510bea5d5",
     "references/public-component-compatibility.md": "8fe766bf1c3aa1ef0915dfc7180d77a19df34fa2c9fdd7e1559472f6511dc285",
     "references/state-and-lifecycle.md": "71af28e899a92922895058f1a8aa403b1e72a695b206ce8dbcfabbc074d76d59"
   }

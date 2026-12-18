@@ -7,12 +7,12 @@
   "source_subpath": null,
   "source_revision": null,
   "tags": [],
-  "content_hash": "b64628d946e6a269d8e4ea46be8070895bd2c31f3a0d3d8ff48ed45ad0d00b4b",
+  "content_hash": "b75c0e93ce5ac15caf6aeaf0f46d0233cfc225e049fe82a3d72a6c0eb73bd257",
   "files": {
-    "SKILL.md": "1a031dee703cdc0a8c6f17589d817e99b9dd0a0a2853e10f48c7d0498cb13153",
+    "SKILL.md": "7b028125590e47c3e51d9f1e8ef291284aea069588473b20dcfc007d852c3d7a",
     "references/cascade-and-overrides.md": "fc3e5a5cd905890e2f1fa20f7054e2b2a0e00c0d5480642e9cd57f464939b7fd",
     "references/declarations-and-side-effects.md": "118a61e7942239be6ac530da1380ecc05996438798129c07f84a66960c67571f",
     "references/layout-and-responsive.md": "a1530f6cffc1589ba5f468045b298e325ac3db428aa715ee769bb8a6214d8f51",
-    "references/stack-adaptation.md": "b6858f412e57377619be6ab14828da9c0780762c7cda955337ba99122ce412ea"
+    "references/stack-adaptation.md": "0c19a203b6ebd258dc32ede116d3add54e3e89f3fa0ce728d73e8c6080e2ef21"
   }
 }

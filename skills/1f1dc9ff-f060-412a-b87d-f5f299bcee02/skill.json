@@ -7,12 +7,12 @@
   "source_subpath": null,
   "source_revision": null,
   "tags": [],
-  "content_hash": "07074599dfdba19215cfd56f7fd8dff563b8618e52427ef5dd3b9fbbad3d6235",
+  "content_hash": "2f758c458cb45e117c1dfce35297ae8a7328d6013cfe5961d389bfe3e051a1dd",
   "files": {
-    "SKILL.md": "36cd4b34697cd51b900f13c9354df1da0dd8406b2b421ad0f331399dfd12803d",
+    "SKILL.md": "cc1723db0891e719847b9a97bd7a79421e70fc6a0817d34cb1d66d6d9bddb9cc",
     "references/api-data-testing.md": "e68a6dde4488161ede670c86ec78c7b8d861ec5972bc230533be070ab74b5200",
     "references/impact-analysis.md": "c5acc1d393ddc1dff3faafa6e37dcada06eadf8f68150154c503dfca1a025b89",
-    "references/report-templates.md": "7c1e3a9fc7b6a5d109b78e81b73ccda1fdd576e52038174ff708ea50289b2756",
+    "references/report-templates.md": "a51f504e0f3db9aaf81ec4035f76a40ade9ba6b5bf6328123c6095e8aa2ab7cf",
     "references/test-design.md": "83b8a1c83cfc73aacb703534f9bb90c5b482c91601a250c578b8ba96732ef5b7",
     "references/ui-testing.md": "16400a46d95e96790f7fb122923b1cb692767ab4bc87bdecfc6be01d930e4693"
   }

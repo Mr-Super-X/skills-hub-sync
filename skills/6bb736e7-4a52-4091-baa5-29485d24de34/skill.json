@@ -7,9 +7,9 @@
   "source_subpath": null,
   "source_revision": null,
   "tags": [],
-  "content_hash": "6220ed5541e4b043ad020d8d031b3273897eec9cb7e4937e3d6e8a7a11dddfc1",
+  "content_hash": "368f3f60389c367f854d0a311ad13b4037eb0f8daadc87536db82162ceb45132",
   "files": {
-    "SKILL.md": "cd814dfb99c36c8aa50a64e1297b9912d2315b13c45b31f96a15ff489bf3f0f7",
+    "SKILL.md": "083de63914e8b4628d12efd09267e3bdbda4cd801bcdfbc1862b59999d535f0d",
     "references/react.md": "cb32fa33caef616841a38bd56420c949e39b572e59547708bea79d195a84cb96",
     "references/vue-ecosystem.md": "ac373784c1abcb5769964f0cef31eb35b6fc9bb7d058729d68ab543a538c1b20",
     "references/vue.md": "a021236ad57be88a185fe5f72ee7e1aaf0fd1b8edabbf8ee646a70058b4f7f4e"
