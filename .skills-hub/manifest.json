@@ -1566,6 +1566,20 @@
         "templates/report.md": "38295d0fd785e8608f330815c59ebd7047942002ec7085aecbed54681f56b0c1"
       }
     },
+    "db16b95b-e79d-486c-9c4b-1391f8270803": {
+      "id": "db16b95b-e79d-486c-9c4b-1391f8270803",
+      "name": "my-research",
+      "description": "指导外部信息检索、技术文档查询、社区排坑、事实核验及技术调研，将可靠信息转化为适用于实际项目的技术判断和解决方案。适用于查询版本相关的技术信息、调查报错和已知缺陷、查找社区实践、核实不确定的主张、分析技术方案或读取外部资料。已有充分可靠依据的简单任务无需加载，不替代项目内部调查、依赖管理、根因诊断或实际运行验证。",
+      "source_type": "local",
+      "source_ref": null,
+      "source_subpath": null,
+      "source_revision": null,
+      "tags": [],
+      "content_hash": "93d5b81cd4bd9fc0ee9c774c6dbd936d85fce37976d14d886652b92f6712b2bc",
+      "files": {
+        "SKILL.md": "9c56dcf81966d7e471ef5077bfab545df6e7c90bbcf08d5a40f71d78fb9dbd38"
+      }
+    },
     "e786f4f5-a7cb-475f-a92d-de89c3a7daa5": {
       "id": "e786f4f5-a7cb-475f-a92d-de89c3a7daa5",
       "name": "archify-pr",
