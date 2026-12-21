@@ -1,13 +1,13 @@
 {
   "id": "89501569-53e5-4f81-81e6-7cb3bcba86a9",
   "name": "my-component-design",
-  "description": "指导前端组件的设计、拆分、组合、接口定义、状态管理、组件通信与复用治理。适用于新建组件、复杂组件开发、公共组件封装、组件重构、状态设计及组件间协作等场景。重点防止职责混乱、过度拆分、过早抽象、接口膨胀、状态重复、隐式耦合和副作用失控。",
+  "description": "当设计、实现、重构或只读评审前端组件的职责、拆分、组合、对外接口、状态归属或资源生命周期时使用。设计交付边界与契约，实施交付变更和验证证据，评审交付可定位的发现。纯样式、单纯操作流程设计和跨业务模块架构调整遵循对应专项流程。",
   "source_type": "local",
   "source_ref": null,
   "source_subpath": null,
   "source_revision": null,
   "tags": [],
-  "content_hash": "ed054762fb3a5195a6d0f9b9f948e6db06abfa16782fdde1d6a502cf5650d676",
+  "content_hash": "ddf2bc6441c4e241d83caecbbe7b34204f58fd276da7c055c862ea5c569c5a6c",
   "files": {
     "SKILL.md": "44868447e1e842a9982790e1bf5a9f90ffe8e9039017a5b169ace76510bea5d5",
     "references/public-component-compatibility.md": "8fe766bf1c3aa1ef0915dfc7180d77a19df34fa2c9fdd7e1559472f6511dc285",

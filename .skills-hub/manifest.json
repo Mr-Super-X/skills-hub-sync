@@ -19,13 +19,13 @@
     "079f5d18-4247-42f2-82c3-ee50c17bddf8": {
       "id": "079f5d18-4247-42f2-82c3-ee50c17bddf8",
       "name": "my-comments",
-      "description": "指导代码注释、JSDoc、API 文档及 TODO 的编写、维护和审查。强调信息增量、业务意图、设计取舍、契约说明及注释与实现同步，避免无意义、过时或虚构的注释。",
+      "description": "当编写、维护或只读审查非显而易见的业务注释、设计说明、公共接口文档、JSDoc 或 TODO 时使用。维护交付有依据的文本修改和适用的验证结果，审查交付可定位的发现、影响与待确认项。普通代码修改仅检查受影响注释且无专项需求时，沿用任务执行流程。",
       "source_type": "local",
       "source_ref": null,
       "source_subpath": null,
       "source_revision": null,
       "tags": [],
-      "content_hash": "7ddc1e8ac2afdc0e45572e0005655427d801a3a6d2ef073eb8d6aaee76862bde",
+      "content_hash": "bfe0738407b980e420b8334dec63ca0a38e441f9572d7993182f65948a2ac7e4",
       "files": {
         "SKILL.md": "20c4af61e7643e0343a17c82d3bcffb04435d6cad969af1ec496ed18ce570f5c"
       }
@@ -47,29 +47,29 @@
     "13b3fef4-9c10-4aec-b01a-8f95c45af49a": {
       "id": "13b3fef4-9c10-4aec-b01a-8f95c45af49a",
       "name": "my-requirements-design",
-      "description": "指导业务需求分析、现有系统调研、需求澄清、技术方案设计、风险评估及验收标准制定。适用于复杂需求、新模块建设、系统设计、架构调整、技术改造和方案评审。",
+      "description": "用于分析复杂需求、澄清关键业务规则、评估实质技术取舍、协调关键验收标准或评审相应方案。交付分析、方案或评审结论及待决事项。明确的局部需求按对应流程直接明确预期或实施。",
       "source_type": "local",
       "source_ref": null,
       "source_subpath": null,
       "source_revision": null,
       "tags": [],
-      "content_hash": "21b84860479c374d6ecdaa1282bf5f100ae4e67a129eae5a04e232101820cfbc",
+      "content_hash": "b61b5fa177669eac1746dc1e8948209a541936caeac507c331cc0f64b2a4b43e",
       "files": {
-        "SKILL.md": "813bf6a88b1e4aa30290f4398e1c4065b77dd64b4c50f67dfc66e91d81080a83"
+        "SKILL.md": "76aef90161c2ef90dd673cdde9a1cd71cc78e261bfcbde7a6de31d622b59b734"
       }
     },
     "1f1dc9ff-f060-412a-b87d-f5f299bcee02": {
       "id": "1f1dc9ff-f060-412a-b87d-f5f299bcee02",
       "name": "my-testing-workflow",
-      "description": "指导企业项目的需求可测试性分析、测试设计、功能验证、缺陷验证、变更影响分析、回归测试及交付验收。适用于功能开发、行为变更、缺陷修复、代码重构、独立测试、真实 UI 与接口数据验证等场景。融合开发自测与专业 QA 测试实践，重点确保需求与验收条件明确、业务结果正确、直接及间接影响得到充分回归、测试结论真实且可追溯。",
+      "description": "用于专项测试设计、独立测试、独立或正式功能验收，以及涉及关键业务链路、共享行为、高风险数据操作或影响边界不清的变更。交付验证结果、影响范围及可追溯证据。其余局部改动的预期、影响与验证路径均明确时，按全局规则执行必要验证。",
       "source_type": "local",
       "source_ref": null,
       "source_subpath": null,
       "source_revision": null,
       "tags": [],
-      "content_hash": "2f758c458cb45e117c1dfce35297ae8a7328d6013cfe5961d389bfe3e051a1dd",
+      "content_hash": "d09f98cf9b828961cd00957704298f4d2c34f5973c92cb050f21c15bb25bc927",
       "files": {
-        "SKILL.md": "cc1723db0891e719847b9a97bd7a79421e70fc6a0817d34cb1d66d6d9bddb9cc",
+        "SKILL.md": "fe86b8cbb7ccb7ad442bd298088e0c8bc580de65c3fe3e19d4e62425dcfec2fd",
         "references/api-data-testing.md": "e68a6dde4488161ede670c86ec78c7b8d861ec5972bc230533be070ab74b5200",
         "references/impact-analysis.md": "c5acc1d393ddc1dff3faafa6e37dcada06eadf8f68150154c503dfca1a025b89",
         "references/report-templates.md": "a51f504e0f3db9aaf81ec4035f76a40ade9ba6b5bf6328123c6095e8aa2ab7cf",
@@ -209,13 +209,13 @@
     "36807b92-cf14-4a08-b58f-21390b632e13": {
       "id": "36807b92-cf14-4a08-b58f-21390b632e13",
       "name": "my-ux-interaction",
-      "description": "指导前端交互行为设计、用户操作反馈、表单交互、搜索筛选、分页、弹窗、异步状态、异常恢复及交互一致性。适用于新增或修改页面交互、业务操作流程、数据展示、表单提交及用户体验优化等场景。重点防止正常路径之外的状态遗漏、重复提交、操作无反馈、状态丢失、异步竞态、异常不可恢复和交互行为不一致。",
+      "description": "当设计、实现或评审用户操作流程、交互状态、反馈、权限呈现或异常恢复时使用。设计交付操作路径及状态规则，实施交付交互变更与真实验证证据，评审交付可定位的发现及依据。纯样式或静态布局任务按对应专项流程处理。",
       "source_type": "local",
       "source_ref": null,
       "source_subpath": null,
       "source_revision": null,
       "tags": [],
-      "content_hash": "9aa25de96299e8c56b95bdde8b896f71d4573a52e091436681e8157c2c18e3e8",
+      "content_hash": "0faddaebe9f32b54fd7bf2bece7f7d38ddb1ca9a30d0916ad994285f2de3e6f1",
       "files": {
         "SKILL.md": "45a9cc23816ca2323f4c0a56803b4f995a0950292ef846f461136d3c7e76435b",
         "references/forms.md": "e4f6781c3ce0a18c0b78ed3d20af83e3ccabcc881a74fbbdc7c05ae1fe05ffe6",
@@ -270,15 +270,15 @@
     "450d1e2a-7338-482f-80db-ef54f6f7d318": {
       "id": "450d1e2a-7338-482f-80db-ef54f6f7d318",
       "name": "my-task-execution",
-      "description": "指导工程任务分级、计划制定、分步实现、验证迭代与交付。适用于代码、配置、测试、脚本等工程产物的新增、修改、删除和修复任务，根据复杂度、影响范围和风险选择最小必要流程。",
+      "description": "当任务已进入代码、配置、测试或脚本等工程产物的新增、修改、删除或修复阶段时使用。根据影响、复杂度和风险选择执行路径，交付实际变更及可核验的验证证据。纯咨询、只读审查、独立测试及仅做需求或方案设计的任务按各自职责处理。独立测试任务明确授权维护测试产物时，对该修改使用本 Skill。",
       "source_type": "local",
       "source_ref": null,
       "source_subpath": null,
       "source_revision": null,
       "tags": [],
-      "content_hash": "47cfb4eafcc1b4e851df0a838b4174fe4da1ce00e1d4c6447579e55472e17411",
+      "content_hash": "b130bc70c5a9e8722411be932aaff20158c4f725cc627cca6a505757e3b3df18",
       "files": {
-        "SKILL.md": "583e72f7badf8c3ed5ac4ee4d17066b745b4d3d04aef53aa12074e40725e21a5"
+        "SKILL.md": "5fd97f5cfa377e07ac024930f64c0b7c19cb29b0133261b22e40458537860d70"
       }
     },
     "45124428-f8d0-446c-81f2-87f387bf4674": {
@@ -326,13 +326,13 @@
     "4d5ef39e-0028-4813-a877-583ca0aef1d1": {
       "id": "4d5ef39e-0028-4813-a877-583ca0aef1d1",
       "name": "my-page-development",
-      "description": "指导前端页面的结构设计、布局规划、骨架实现、分阶段开发与页面验收。适用于新建页面、页面改版、复杂布局、业务表单、管理后台、移动端页面及数据大屏等场景。重点防止页面结构不合理、信息层级混乱、未经布局确认直接实现细节，以及一次性开发导致的大规模返工。",
+      "description": "当新建页面、调整页面级结构、规划主要区块与信息层级，或评审已有页面结构时使用。设计交付页面结构与布局约束，按需交付可交互 HTML 原型、浏览器中的 HTML UI 方案和待决事项，成品交付页面及验证证据，评审交付有依据的发现。纯样式、局部交互、组件内部调整和独立测试按各自专项流程处理。",
       "source_type": "local",
       "source_ref": null,
       "source_subpath": null,
       "source_revision": null,
       "tags": [],
-      "content_hash": "43e2923a23de6eac1880aef4abd46c64cd5771f161b52dca2c709af823306ea1",
+      "content_hash": "6c7463e806f6f4a52831c5f1d84b64bee89e3610549ba48115ab5138a16ed0e3",
       "files": {
         "SKILL.md": "19b26d59aef467689d89a1a59be0eafea80ddbe15bb5807901fb212911afa904"
       }
@@ -354,13 +354,13 @@
     "5dacfbdc-e917-446d-81dd-684d6d13c691": {
       "id": "5dacfbdc-e917-446d-81dd-684d6d13c691",
       "name": "my-frontend-architecture",
-      "description": "指导前端架构分析、设计、模块划分、目录组织、依赖治理与渐进式演进。适用于新项目初始化、复杂业务模块开发、架构评审、跨模块功能设计、公共能力抽取及架构重构等场景。重点防止职责混乱、模块耦合、循环依赖、状态失控、过度抽象、架构不一致和无必要的大规模重构。",
+      "description": "当前端需要定义或评审模块职责、目录归属、跨模块依赖、公共接口、数据流、共享状态或架构迁移时使用。评审交付有证据的发现，设计交付架构决策和实施条件，实施交付实际变更与迁移验证。沿用既有边界的局部组件、样式和交互工作按对应专项处理。",
       "source_type": "local",
       "source_ref": null,
       "source_subpath": null,
       "source_revision": null,
       "tags": [],
-      "content_hash": "19bb607cbd14cd21d1cc5d706383cdb27e136245e35625113018ded0b22cc965",
+      "content_hash": "36b848e11059cdef69b9eebf5417613a31797035eec2fcd7a0ff964592e13c23",
       "files": {
         "SKILL.md": "de5c02bb52175b1325f60db8e3034010d4a17225a48f2d2b6e4d1f10c95ccc95",
         "references/dependency-boundaries.md": "f403b6a94247193de416b42bc3e691c563fe75f517b46f1c0e0f86a786586e3d",
@@ -401,13 +401,13 @@
     "6bb736e7-4a52-4091-baa5-29485d24de34": {
       "id": "6bb736e7-4a52-4091-baa5-29485d24de34",
       "name": "my-frontend",
-      "description": "指导前端通用编码实现与代码审查，适用于 JavaScript、TypeScript、React、Vue 及相关生态。重点保障类型安全、渲染正确性、响应式行为、框架 API 使用、副作用管理和资源生命周期。涉及前端代码新增、修改、重构或审查时加载；纯样式修改、纯设计分析及不涉及前端代码实现的任务无需调用。",
+      "description": "用于编写、修改、重构或审查前端 JavaScript、TypeScript 及框架实现，包括只读代码审查。交付实际变更或可定位的发现，重点核对类型、数据边界、渲染、响应式和副作用。纯样式、静态文本及不涉及前端实现的设计工作按对应任务处理。",
       "source_type": "local",
       "source_ref": null,
       "source_subpath": null,
       "source_revision": null,
       "tags": [],
-      "content_hash": "368f3f60389c367f854d0a311ad13b4037eb0f8daadc87536db82162ceb45132",
+      "content_hash": "415feb36ab4c2608bcdfdd3614c31da5598de16388f28803099a00ca83c93c47",
       "files": {
         "SKILL.md": "083de63914e8b4628d12efd09267e3bdbda4cd801bcdfbc1862b59999d535f0d",
         "references/react.md": "cb32fa33caef616841a38bd56420c949e39b572e59547708bea79d195a84cb96",
@@ -446,13 +446,13 @@
     "77309fe7-3eba-4d0a-8080-a5d7c92b576b": {
       "id": "77309fe7-3eba-4d0a-8080-a5d7c92b576b",
       "name": "my-fe-be-integration",
-      "description": "执行前后端联调、真实接口接入、Mock 切换、接口契约核验、请求异常排查及业务闭环验收。用户要求对接接口、联调页面、排查请求或验证前后端数据一致性时使用。基于真实代码、环境和运行证据，不编造接口或验证结果。",
+      "description": "当需要核验前后端接口契约或数据映射、接入真实服务、按环境切换 Mock、定位跨层请求异常或验收真实集成链路时使用。按任务交付契约差异、诊断证据、接入结果或联调结论。仅验收业务功能且无需核对前后端集成时，使用专项测试流程。",
       "source_type": "local",
       "source_ref": null,
       "source_subpath": null,
       "source_revision": null,
       "tags": [],
-      "content_hash": "3124ebe47655720446f59ee9650948dd6637c22bae05230551a8de463fda7439",
+      "content_hash": "cb2e1270e42f45266f4ddac0a957aa6b462c18f9434317cdb5c733caa5206ad9",
       "files": {
         "SKILL.md": "bd9209389fa07575c84d92725cf7ac75a5de7c2009803df51fc31aa024d591e5",
         "evals/evals.json": "a6903abef4996ff883757dea4d0c07c1e973ec88e24b661211048d5502bbe7f1",
@@ -467,13 +467,13 @@
     "7ecd4e1a-c4c4-4ade-8a6e-2e5253d13a64": {
       "id": "7ecd4e1a-c4c4-4ade-8a6e-2e5253d13a64",
       "name": "my-subagent-orchestration",
-      "description": "子代理与并行协作的使用条件、契约格式和复核规则。当考虑派发子代理、并行拆分任务、判断串行/并行、或复核子代理返回结论时使用。",
+      "description": "在需要决定是否委派子任务、协调多个代理串行或并行执行，或组织独立复核时使用。产出协作方式、适用的子任务契约及复核结论。单会话内的常规工具批量调用按任务自身流程处理。",
       "source_type": "local",
       "source_ref": null,
       "source_subpath": null,
       "source_revision": null,
       "tags": [],
-      "content_hash": "90ba74c2971de97ed2874af07a909ddab8c363cda4d7caceaf4e0707c02dc48b",
+      "content_hash": "392bd8c484f002ac14443f0c7af790fbedcae7ce9b51bfb752e1437e1cd46e21",
       "files": {
         "SKILL.md": "8f4fd1df7ed17ea48bea999ab61ddd3a575fb32d46da2685fbda13a5b18aa80c"
       }
@@ -510,13 +510,13 @@
     "89501569-53e5-4f81-81e6-7cb3bcba86a9": {
       "id": "89501569-53e5-4f81-81e6-7cb3bcba86a9",
       "name": "my-component-design",
-      "description": "指导前端组件的设计、拆分、组合、接口定义、状态管理、组件通信与复用治理。适用于新建组件、复杂组件开发、公共组件封装、组件重构、状态设计及组件间协作等场景。重点防止职责混乱、过度拆分、过早抽象、接口膨胀、状态重复、隐式耦合和副作用失控。",
+      "description": "当设计、实现、重构或只读评审前端组件的职责、拆分、组合、对外接口、状态归属或资源生命周期时使用。设计交付边界与契约，实施交付变更和验证证据，评审交付可定位的发现。纯样式、单纯操作流程设计和跨业务模块架构调整遵循对应专项流程。",
       "source_type": "local",
       "source_ref": null,
       "source_subpath": null,
       "source_revision": null,
       "tags": [],
-      "content_hash": "ed054762fb3a5195a6d0f9b9f948e6db06abfa16782fdde1d6a502cf5650d676",
+      "content_hash": "ddf2bc6441c4e241d83caecbbe7b34204f58fd276da7c055c862ea5c569c5a6c",
       "files": {
         "SKILL.md": "44868447e1e842a9982790e1bf5a9f90ffe8e9039017a5b169ace76510bea5d5",
         "references/public-component-compatibility.md": "8fe766bf1c3aa1ef0915dfc7180d77a19df34fa2c9fdd7e1559472f6511dc285",
@@ -1260,13 +1260,13 @@
     "ad29d548-34fc-407f-8404-11622ea60391": {
       "id": "ad29d548-34fc-407f-8404-11622ea60391",
       "name": "my-performance",
-      "description": "指导前端性能分析、瓶颈定位、针对性优化、效果验证与性能回归防护。适用于首屏加载缓慢、页面卡顿、交互延迟、大数据量渲染、资源体积过大、重复请求、内存泄漏、长时间运行性能退化及性能专项评审等场景。重点防止未经测量盲目优化、过度缓存、无效记忆化、资源加载策略失控和以牺牲业务正确性换取性能收益。",
+      "description": "当出现可观察的前端性能问题、明确的性能风险、度量目标或专项评审需求时使用。静态评审交付可定位的风险与测量建议，运行诊断交付证据及确认的瓶颈或待验证假设，实施优化交付变更、可比结果和回归证据。无明确性能风险的普通功能开发沿用任务自身流程。",
       "source_type": "local",
       "source_ref": null,
       "source_subpath": null,
       "source_revision": null,
       "tags": [],
-      "content_hash": "ba43845c201bc836863f21a3629f92b498b5ca2cd00edb6beb95e02907f59596",
+      "content_hash": "4333eb6d08276182a974ca53f0dc75c9a20f7568994c46e132ad5f9ac8b8d028",
       "files": {
         "SKILL.md": "d0f8d38b392f2dd74f0e12c0069c0005ef907a835d341711c4dfbde5bdd5850c",
         "references/loading-network-cache.md": "248813023b7a589e2cb59f925f957e0a70540befabba376dc7f650c188eeffe6",
@@ -1315,29 +1315,29 @@
     "cf402c47-5a0a-48f1-bebb-38baeded205b": {
       "id": "cf402c47-5a0a-48f1-bebb-38baeded205b",
       "name": "my-debugging",
-      "description": "指导缺陷复现、证据收集、根因定位、假设验证、诊断插桩及修复防循环。适用于报错、测试失败、页面异常、接口故障、构建失败、偶发问题、反复修复无效及 AI 代理执行异常等场景。",
+      "description": "当报错、测试失败、偶发异常或 AI 代理执行异常需要进一步复现、取证或区分根因时使用。原因不明的异常阻碍推进，或同一问题连续两次修复均经复测确认失败时，按全局规则加载。交付已确认的根因或待验证假设、关键证据、影响和下一步。原因清楚、影响局部且证据充分的普通修复可按任务流程直接处理。",
       "source_type": "local",
       "source_ref": null,
       "source_subpath": null,
       "source_revision": null,
       "tags": [],
-      "content_hash": "e714efaaa38e7fcaf70daab4fe563f412f91b32531ce4b340682a8ef82db5a17",
+      "content_hash": "bc3f11ada83d76ae21e1c194320eb5b99a19b3c98a6ba093479e4bc475b9500e",
       "files": {
-        "SKILL.md": "cfdc7b5d6eafae7479e19890a0e7a74bad05a9a3180d5316dea0ff6e3732860d"
+        "SKILL.md": "4dfbbceead83ef8902923913bbf1b6e8959c3ce67134107bde9b3df6df98ae12"
       }
     },
     "cfab444e-8440-4916-bfc7-08aafe67263a": {
       "id": "cfab444e-8440-4916-bfc7-08aafe67263a",
       "name": "my-delivery-checklist",
-      "description": "指导工程任务交付前的最终自检、验证证据审查、交付状态判定与结果报告。适用于代码、配置、测试、脚本等工程产物修改后的交付，确保结果真实、可验证、可追溯。",
+      "description": "用于跨模块、高风险、正式移交或需汇总多方证据与未完成验收项的工程交付。核对最终差异、有效证据、完成程度及剩余条件。局部低风险变更按任务执行流程交付，独立测试报告按专项测试流程处理。",
       "source_type": "local",
       "source_ref": null,
       "source_subpath": null,
       "source_revision": null,
       "tags": [],
-      "content_hash": "d01604369bd974f0d8b1087224d1076475729a29a8e4ceec913667e515d60fc3",
+      "content_hash": "b884466332f96f47b3555497153a81b393b6646a6ec489a237a2696ca6e6764b",
       "files": {
-        "SKILL.md": "9fae7d675eea40458d5efea933626070a4aea45b1fd295a1e5c65a611456409b"
+        "SKILL.md": "90fe6a06f14a5e792b8e51e0529126d51ea217a874f8f0e34c1d9d6b8620a9d9"
       }
     },
     "cfc8838f-84e8-4134-9361-3a43b082b0ec": {
@@ -1424,13 +1424,13 @@
     "ec217474-0eb4-4655-a2bc-97e5670e2605": {
       "id": "ec217474-0eb4-4655-a2bc-97e5670e2605",
       "name": "my-css-style",
-      "description": "指导前端页面布局设计、样式编写、修改、重构与排障。遵循骨架先行、职责明确、低权重、受控层叠、精确声明和最小影响原则，使样式行为可预测、可维护、可扩展。适用于 CSS、SCSS、Less、CSS Modules、Scoped CSS、Tailwind CSS、CSS-in-JS 及组件库样式定制，重点防止页面结构返工、层叠失控、选择器权重膨胀、全局污染、缩写属性意外重置及组件间样式冲突。",
+      "description": "当设计、实现、修改、重构、排查或只读审查前端样式、组件外观、容器布局与响应式行为时使用。设计交付布局或呈现约束，实施交付样式变更和实际渲染证据，排障或审查交付可定位的依据、影响和待验证项。页面区块规划、骨架确认和业务交互规则按对应专项流程处理。",
       "source_type": "local",
       "source_ref": null,
       "source_subpath": null,
       "source_revision": null,
       "tags": [],
-      "content_hash": "b75c0e93ce5ac15caf6aeaf0f46d0233cfc225e049fe82a3d72a6c0eb73bd257",
+      "content_hash": "79f8e9477406af9aae967e2d1d83ff3cce2784b0b193fb24f0a527985ca9f1b8",
       "files": {
         "SKILL.md": "7b028125590e47c3e51d9f1e8ef291284aea069588473b20dcfc007d852c3d7a",
         "references/cascade-and-overrides.md": "fc3e5a5cd905890e2f1fa20f7054e2b2a0e00c0d5480642e9cd57f464939b7fd",
@@ -1456,13 +1456,13 @@
     "f3a2881b-f20b-4cfa-bd97-22f08fa16497": {
       "id": "f3a2881b-f20b-4cfa-bd97-22f08fa16497",
       "name": "my-dependencies",
-      "description": "指导第三方 API、框架行为、CLI 参数及外部依赖的查证、选型、安全审查和版本管理。适用于外部技术信息核实、依赖新增、升级、替换及 MCP 服务接入，防止虚构依赖、不兼容用法和供应链风险。",
+      "description": "用于外部依赖的选型、引入、升级、替换、来源与兼容性风险核查，或 MCP 等外部工具接入。交付查证依据、实际解析结果、安全和验证证据。单个 API、版本行为或 CLI 参数可用对应版本的可靠证据直接查证。",
       "source_type": "local",
       "source_ref": null,
       "source_subpath": null,
       "source_revision": null,
       "tags": [],
-      "content_hash": "db00d9873646ee01bfe7ed08da063c57b151e1b49cfb100e3782a6ec1e331185",
+      "content_hash": "14b039e2ed1772731a6d0b2f6603068d11ba2ad94d630cdc5953bbd2818d488e",
       "files": {
         "SKILL.md": "0876e9df9bcde085f1e5d72239aa2021430b61406bdd4badb69f3ee766e7d386"
       }

@@ -1,14 +1,14 @@
 {
   "id": "450d1e2a-7338-482f-80db-ef54f6f7d318",
   "name": "my-task-execution",
-  "description": "指导工程任务分级、计划制定、分步实现、验证迭代与交付。适用于代码、配置、测试、脚本等工程产物的新增、修改、删除和修复任务，根据复杂度、影响范围和风险选择最小必要流程。",
+  "description": "当任务已进入代码、配置、测试或脚本等工程产物的新增、修改、删除或修复阶段时使用。根据影响、复杂度和风险选择执行路径，交付实际变更及可核验的验证证据。纯咨询、只读审查、独立测试及仅做需求或方案设计的任务按各自职责处理。独立测试任务明确授权维护测试产物时，对该修改使用本 Skill。",
   "source_type": "local",
   "source_ref": null,
   "source_subpath": null,
   "source_revision": null,
   "tags": [],
-  "content_hash": "47cfb4eafcc1b4e851df0a838b4174fe4da1ce00e1d4c6447579e55472e17411",
+  "content_hash": "b130bc70c5a9e8722411be932aaff20158c4f725cc627cca6a505757e3b3df18",
   "files": {
-    "SKILL.md": "583e72f7badf8c3ed5ac4ee4d17066b745b4d3d04aef53aa12074e40725e21a5"
+    "SKILL.md": "5fd97f5cfa377e07ac024930f64c0b7c19cb29b0133261b22e40458537860d70"
   }
 }

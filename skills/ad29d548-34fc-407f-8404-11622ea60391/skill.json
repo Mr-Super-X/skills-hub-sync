@@ -1,13 +1,13 @@
 {
   "id": "ad29d548-34fc-407f-8404-11622ea60391",
   "name": "my-performance",
-  "description": "指导前端性能分析、瓶颈定位、针对性优化、效果验证与性能回归防护。适用于首屏加载缓慢、页面卡顿、交互延迟、大数据量渲染、资源体积过大、重复请求、内存泄漏、长时间运行性能退化及性能专项评审等场景。重点防止未经测量盲目优化、过度缓存、无效记忆化、资源加载策略失控和以牺牲业务正确性换取性能收益。",
+  "description": "当出现可观察的前端性能问题、明确的性能风险、度量目标或专项评审需求时使用。静态评审交付可定位的风险与测量建议，运行诊断交付证据及确认的瓶颈或待验证假设，实施优化交付变更、可比结果和回归证据。无明确性能风险的普通功能开发沿用任务自身流程。",
   "source_type": "local",
   "source_ref": null,
   "source_subpath": null,
   "source_revision": null,
   "tags": [],
-  "content_hash": "ba43845c201bc836863f21a3629f92b498b5ca2cd00edb6beb95e02907f59596",
+  "content_hash": "4333eb6d08276182a974ca53f0dc75c9a20f7568994c46e132ad5f9ac8b8d028",
   "files": {
     "SKILL.md": "d0f8d38b392f2dd74f0e12c0069c0005ef907a835d341711c4dfbde5bdd5850c",
     "references/loading-network-cache.md": "248813023b7a589e2cb59f925f957e0a70540befabba376dc7f650c188eeffe6",

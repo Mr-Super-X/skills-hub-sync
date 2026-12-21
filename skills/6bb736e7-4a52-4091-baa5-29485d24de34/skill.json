@@ -1,13 +1,13 @@
 {
   "id": "6bb736e7-4a52-4091-baa5-29485d24de34",
   "name": "my-frontend",
-  "description": "指导前端通用编码实现与代码审查，适用于 JavaScript、TypeScript、React、Vue 及相关生态。重点保障类型安全、渲染正确性、响应式行为、框架 API 使用、副作用管理和资源生命周期。涉及前端代码新增、修改、重构或审查时加载；纯样式修改、纯设计分析及不涉及前端代码实现的任务无需调用。",
+  "description": "用于编写、修改、重构或审查前端 JavaScript、TypeScript 及框架实现，包括只读代码审查。交付实际变更或可定位的发现，重点核对类型、数据边界、渲染、响应式和副作用。纯样式、静态文本及不涉及前端实现的设计工作按对应任务处理。",
   "source_type": "local",
   "source_ref": null,
   "source_subpath": null,
   "source_revision": null,
   "tags": [],
-  "content_hash": "368f3f60389c367f854d0a311ad13b4037eb0f8daadc87536db82162ceb45132",
+  "content_hash": "415feb36ab4c2608bcdfdd3614c31da5598de16388f28803099a00ca83c93c47",
   "files": {
     "SKILL.md": "083de63914e8b4628d12efd09267e3bdbda4cd801bcdfbc1862b59999d535f0d",
     "references/react.md": "cb32fa33caef616841a38bd56420c949e39b572e59547708bea79d195a84cb96",

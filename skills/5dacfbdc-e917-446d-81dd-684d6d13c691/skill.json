@@ -1,13 +1,13 @@
 {
   "id": "5dacfbdc-e917-446d-81dd-684d6d13c691",
   "name": "my-frontend-architecture",
-  "description": "指导前端架构分析、设计、模块划分、目录组织、依赖治理与渐进式演进。适用于新项目初始化、复杂业务模块开发、架构评审、跨模块功能设计、公共能力抽取及架构重构等场景。重点防止职责混乱、模块耦合、循环依赖、状态失控、过度抽象、架构不一致和无必要的大规模重构。",
+  "description": "当前端需要定义或评审模块职责、目录归属、跨模块依赖、公共接口、数据流、共享状态或架构迁移时使用。评审交付有证据的发现，设计交付架构决策和实施条件，实施交付实际变更与迁移验证。沿用既有边界的局部组件、样式和交互工作按对应专项处理。",
   "source_type": "local",
   "source_ref": null,
   "source_subpath": null,
   "source_revision": null,
   "tags": [],
-  "content_hash": "19bb607cbd14cd21d1cc5d706383cdb27e136245e35625113018ded0b22cc965",
+  "content_hash": "36b848e11059cdef69b9eebf5417613a31797035eec2fcd7a0ff964592e13c23",
   "files": {
     "SKILL.md": "de5c02bb52175b1325f60db8e3034010d4a17225a48f2d2b6e4d1f10c95ccc95",
     "references/dependency-boundaries.md": "f403b6a94247193de416b42bc3e691c563fe75f517b46f1c0e0f86a786586e3d",

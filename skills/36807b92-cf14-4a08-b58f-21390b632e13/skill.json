@@ -1,13 +1,13 @@
 {
   "id": "36807b92-cf14-4a08-b58f-21390b632e13",
   "name": "my-ux-interaction",
-  "description": "指导前端交互行为设计、用户操作反馈、表单交互、搜索筛选、分页、弹窗、异步状态、异常恢复及交互一致性。适用于新增或修改页面交互、业务操作流程、数据展示、表单提交及用户体验优化等场景。重点防止正常路径之外的状态遗漏、重复提交、操作无反馈、状态丢失、异步竞态、异常不可恢复和交互行为不一致。",
+  "description": "当设计、实现或评审用户操作流程、交互状态、反馈、权限呈现或异常恢复时使用。设计交付操作路径及状态规则，实施交付交互变更与真实验证证据，评审交付可定位的发现及依据。纯样式或静态布局任务按对应专项流程处理。",
   "source_type": "local",
   "source_ref": null,
   "source_subpath": null,
   "source_revision": null,
   "tags": [],
-  "content_hash": "9aa25de96299e8c56b95bdde8b896f71d4573a52e091436681e8157c2c18e3e8",
+  "content_hash": "0faddaebe9f32b54fd7bf2bece7f7d38ddb1ca9a30d0916ad994285f2de3e6f1",
   "files": {
     "SKILL.md": "45a9cc23816ca2323f4c0a56803b4f995a0950292ef846f461136d3c7e76435b",
     "references/forms.md": "e4f6781c3ce0a18c0b78ed3d20af83e3ccabcc881a74fbbdc7c05ae1fe05ffe6",

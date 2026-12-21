@@ -1,13 +1,13 @@
 {
   "id": "f3a2881b-f20b-4cfa-bd97-22f08fa16497",
   "name": "my-dependencies",
-  "description": "指导第三方 API、框架行为、CLI 参数及外部依赖的查证、选型、安全审查和版本管理。适用于外部技术信息核实、依赖新增、升级、替换及 MCP 服务接入，防止虚构依赖、不兼容用法和供应链风险。",
+  "description": "用于外部依赖的选型、引入、升级、替换、来源与兼容性风险核查，或 MCP 等外部工具接入。交付查证依据、实际解析结果、安全和验证证据。单个 API、版本行为或 CLI 参数可用对应版本的可靠证据直接查证。",
   "source_type": "local",
   "source_ref": null,
   "source_subpath": null,
   "source_revision": null,
   "tags": [],
-  "content_hash": "db00d9873646ee01bfe7ed08da063c57b151e1b49cfb100e3782a6ec1e331185",
+  "content_hash": "14b039e2ed1772731a6d0b2f6603068d11ba2ad94d630cdc5953bbd2818d488e",
   "files": {
     "SKILL.md": "0876e9df9bcde085f1e5d72239aa2021430b61406bdd4badb69f3ee766e7d386"
   }

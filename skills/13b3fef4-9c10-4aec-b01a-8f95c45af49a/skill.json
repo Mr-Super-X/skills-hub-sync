@@ -1,14 +1,14 @@
 {
   "id": "13b3fef4-9c10-4aec-b01a-8f95c45af49a",
   "name": "my-requirements-design",
-  "description": "指导业务需求分析、现有系统调研、需求澄清、技术方案设计、风险评估及验收标准制定。适用于复杂需求、新模块建设、系统设计、架构调整、技术改造和方案评审。",
+  "description": "用于分析复杂需求、澄清关键业务规则、评估实质技术取舍、协调关键验收标准或评审相应方案。交付分析、方案或评审结论及待决事项。明确的局部需求按对应流程直接明确预期或实施。",
   "source_type": "local",
   "source_ref": null,
   "source_subpath": null,
   "source_revision": null,
   "tags": [],
-  "content_hash": "21b84860479c374d6ecdaa1282bf5f100ae4e67a129eae5a04e232101820cfbc",
+  "content_hash": "b61b5fa177669eac1746dc1e8948209a541936caeac507c331cc0f64b2a4b43e",
   "files": {
-    "SKILL.md": "813bf6a88b1e4aa30290f4398e1c4065b77dd64b4c50f67dfc66e91d81080a83"
+    "SKILL.md": "76aef90161c2ef90dd673cdde9a1cd71cc78e261bfcbde7a6de31d622b59b734"
   }
 }

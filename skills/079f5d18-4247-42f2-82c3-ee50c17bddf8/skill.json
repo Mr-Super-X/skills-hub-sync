@@ -1,13 +1,13 @@
 {
   "id": "079f5d18-4247-42f2-82c3-ee50c17bddf8",
   "name": "my-comments",
-  "description": "指导代码注释、JSDoc、API 文档及 TODO 的编写、维护和审查。强调信息增量、业务意图、设计取舍、契约说明及注释与实现同步，避免无意义、过时或虚构的注释。",
+  "description": "当编写、维护或只读审查非显而易见的业务注释、设计说明、公共接口文档、JSDoc 或 TODO 时使用。维护交付有依据的文本修改和适用的验证结果，审查交付可定位的发现、影响与待确认项。普通代码修改仅检查受影响注释且无专项需求时，沿用任务执行流程。",
   "source_type": "local",
   "source_ref": null,
   "source_subpath": null,
   "source_revision": null,
   "tags": [],
-  "content_hash": "7ddc1e8ac2afdc0e45572e0005655427d801a3a6d2ef073eb8d6aaee76862bde",
+  "content_hash": "bfe0738407b980e420b8334dec63ca0a38e441f9572d7993182f65948a2ac7e4",
   "files": {
     "SKILL.md": "20c4af61e7643e0343a17c82d3bcffb04435d6cad969af1ec496ed18ce570f5c"
   }

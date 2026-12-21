@@ -1,14 +1,14 @@
 {
   "id": "cf402c47-5a0a-48f1-bebb-38baeded205b",
   "name": "my-debugging",
-  "description": "指导缺陷复现、证据收集、根因定位、假设验证、诊断插桩及修复防循环。适用于报错、测试失败、页面异常、接口故障、构建失败、偶发问题、反复修复无效及 AI 代理执行异常等场景。",
+  "description": "当报错、测试失败、偶发异常或 AI 代理执行异常需要进一步复现、取证或区分根因时使用。原因不明的异常阻碍推进，或同一问题连续两次修复均经复测确认失败时，按全局规则加载。交付已确认的根因或待验证假设、关键证据、影响和下一步。原因清楚、影响局部且证据充分的普通修复可按任务流程直接处理。",
   "source_type": "local",
   "source_ref": null,
   "source_subpath": null,
   "source_revision": null,
   "tags": [],
-  "content_hash": "e714efaaa38e7fcaf70daab4fe563f412f91b32531ce4b340682a8ef82db5a17",
+  "content_hash": "bc3f11ada83d76ae21e1c194320eb5b99a19b3c98a6ba093479e4bc475b9500e",
   "files": {
-    "SKILL.md": "cfdc7b5d6eafae7479e19890a0e7a74bad05a9a3180d5316dea0ff6e3732860d"
+    "SKILL.md": "4dfbbceead83ef8902923913bbf1b6e8959c3ce67134107bde9b3df6df98ae12"
   }
 }

@@ -1,14 +1,14 @@
 {
   "id": "cfab444e-8440-4916-bfc7-08aafe67263a",
   "name": "my-delivery-checklist",
-  "description": "指导工程任务交付前的最终自检、验证证据审查、交付状态判定与结果报告。适用于代码、配置、测试、脚本等工程产物修改后的交付，确保结果真实、可验证、可追溯。",
+  "description": "用于跨模块、高风险、正式移交或需汇总多方证据与未完成验收项的工程交付。核对最终差异、有效证据、完成程度及剩余条件。局部低风险变更按任务执行流程交付，独立测试报告按专项测试流程处理。",
   "source_type": "local",
   "source_ref": null,
   "source_subpath": null,
   "source_revision": null,
   "tags": [],
-  "content_hash": "d01604369bd974f0d8b1087224d1076475729a29a8e4ceec913667e515d60fc3",
+  "content_hash": "b884466332f96f47b3555497153a81b393b6646a6ec489a237a2696ca6e6764b",
   "files": {
-    "SKILL.md": "9fae7d675eea40458d5efea933626070a4aea45b1fd295a1e5c65a611456409b"
+    "SKILL.md": "90fe6a06f14a5e792b8e51e0529126d51ea217a874f8f0e34c1d9d6b8620a9d9"
   }
 }

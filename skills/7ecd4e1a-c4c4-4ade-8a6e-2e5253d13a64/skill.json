@@ -1,13 +1,13 @@
 {
   "id": "7ecd4e1a-c4c4-4ade-8a6e-2e5253d13a64",
   "name": "my-subagent-orchestration",
-  "description": "子代理与并行协作的使用条件、契约格式和复核规则。当考虑派发子代理、并行拆分任务、判断串行/并行、或复核子代理返回结论时使用。",
+  "description": "在需要决定是否委派子任务、协调多个代理串行或并行执行，或组织独立复核时使用。产出协作方式、适用的子任务契约及复核结论。单会话内的常规工具批量调用按任务自身流程处理。",
   "source_type": "local",
   "source_ref": null,
   "source_subpath": null,
   "source_revision": null,
   "tags": [],
-  "content_hash": "90ba74c2971de97ed2874af07a909ddab8c363cda4d7caceaf4e0707c02dc48b",
+  "content_hash": "392bd8c484f002ac14443f0c7af790fbedcae7ce9b51bfb752e1437e1cd46e21",
   "files": {
     "SKILL.md": "8f4fd1df7ed17ea48bea999ab61ddd3a575fb32d46da2685fbda13a5b18aa80c"
   }

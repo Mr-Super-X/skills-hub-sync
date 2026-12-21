@@ -1,13 +1,13 @@
 {
   "id": "77309fe7-3eba-4d0a-8080-a5d7c92b576b",
   "name": "my-fe-be-integration",
-  "description": "执行前后端联调、真实接口接入、Mock 切换、接口契约核验、请求异常排查及业务闭环验收。用户要求对接接口、联调页面、排查请求或验证前后端数据一致性时使用。基于真实代码、环境和运行证据，不编造接口或验证结果。",
+  "description": "当需要核验前后端接口契约或数据映射、接入真实服务、按环境切换 Mock、定位跨层请求异常或验收真实集成链路时使用。按任务交付契约差异、诊断证据、接入结果或联调结论。仅验收业务功能且无需核对前后端集成时，使用专项测试流程。",
   "source_type": "local",
   "source_ref": null,
   "source_subpath": null,
   "source_revision": null,
   "tags": [],
-  "content_hash": "3124ebe47655720446f59ee9650948dd6637c22bae05230551a8de463fda7439",
+  "content_hash": "cb2e1270e42f45266f4ddac0a957aa6b462c18f9434317cdb5c733caa5206ad9",
   "files": {
     "SKILL.md": "bd9209389fa07575c84d92725cf7ac75a5de7c2009803df51fc31aa024d591e5",
     "evals/evals.json": "a6903abef4996ff883757dea4d0c07c1e973ec88e24b661211048d5502bbe7f1",

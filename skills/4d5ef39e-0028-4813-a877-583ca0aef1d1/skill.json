@@ -1,13 +1,13 @@
 {
   "id": "4d5ef39e-0028-4813-a877-583ca0aef1d1",
   "name": "my-page-development",
-  "description": "指导前端页面的结构设计、布局规划、骨架实现、分阶段开发与页面验收。适用于新建页面、页面改版、复杂布局、业务表单、管理后台、移动端页面及数据大屏等场景。重点防止页面结构不合理、信息层级混乱、未经布局确认直接实现细节，以及一次性开发导致的大规模返工。",
+  "description": "当新建页面、调整页面级结构、规划主要区块与信息层级，或评审已有页面结构时使用。设计交付页面结构与布局约束，按需交付可交互 HTML 原型、浏览器中的 HTML UI 方案和待决事项，成品交付页面及验证证据，评审交付有依据的发现。纯样式、局部交互、组件内部调整和独立测试按各自专项流程处理。",
   "source_type": "local",
   "source_ref": null,
   "source_subpath": null,
   "source_revision": null,
   "tags": [],
-  "content_hash": "43e2923a23de6eac1880aef4abd46c64cd5771f161b52dca2c709af823306ea1",
+  "content_hash": "6c7463e806f6f4a52831c5f1d84b64bee89e3610549ba48115ab5138a16ed0e3",
   "files": {
     "SKILL.md": "19b26d59aef467689d89a1a59be0eafea80ddbe15bb5807901fb212911afa904"
   }

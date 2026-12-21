@@ -1,15 +1,15 @@
 {
   "id": "1f1dc9ff-f060-412a-b87d-f5f299bcee02",
   "name": "my-testing-workflow",
-  "description": "指导企业项目的需求可测试性分析、测试设计、功能验证、缺陷验证、变更影响分析、回归测试及交付验收。适用于功能开发、行为变更、缺陷修复、代码重构、独立测试、真实 UI 与接口数据验证等场景。融合开发自测与专业 QA 测试实践，重点确保需求与验收条件明确、业务结果正确、直接及间接影响得到充分回归、测试结论真实且可追溯。",
+  "description": "用于专项测试设计、独立测试、独立或正式功能验收，以及涉及关键业务链路、共享行为、高风险数据操作或影响边界不清的变更。交付验证结果、影响范围及可追溯证据。其余局部改动的预期、影响与验证路径均明确时，按全局规则执行必要验证。",
   "source_type": "local",
   "source_ref": null,
   "source_subpath": null,
   "source_revision": null,
   "tags": [],
-  "content_hash": "2f758c458cb45e117c1dfce35297ae8a7328d6013cfe5961d389bfe3e051a1dd",
+  "content_hash": "d09f98cf9b828961cd00957704298f4d2c34f5973c92cb050f21c15bb25bc927",
   "files": {
-    "SKILL.md": "cc1723db0891e719847b9a97bd7a79421e70fc6a0817d34cb1d66d6d9bddb9cc",
+    "SKILL.md": "fe86b8cbb7ccb7ad442bd298088e0c8bc580de65c3fe3e19d4e62425dcfec2fd",
     "references/api-data-testing.md": "e68a6dde4488161ede670c86ec78c7b8d861ec5972bc230533be070ab74b5200",
     "references/impact-analysis.md": "c5acc1d393ddc1dff3faafa6e37dcada06eadf8f68150154c503dfca1a025b89",
     "references/report-templates.md": "a51f504e0f3db9aaf81ec4035f76a40ade9ba6b5bf6328123c6095e8aa2ab7cf",
