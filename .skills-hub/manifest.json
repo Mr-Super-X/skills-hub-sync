@@ -1463,6 +1463,20 @@
         "scripts/verify_style.py": "262c321794c7befca1c03095bfaab19490bb44b4dd760fe518d183dfb8a6a556"
       }
     },
+    "c642bb1c-b641-4c98-9227-f2ebc8290690": {
+      "id": "c642bb1c-b641-4c98-9227-f2ebc8290690",
+      "name": "search",
+      "description": "Search the web and read pages with Exa. Use when a request needs current facts, external sources, a supplied URL, or information about people, companies, news or publications.",
+      "source_type": "git",
+      "source_ref": "https://github.com/exa-labs/exa-mcp-server",
+      "source_subpath": "skills/search",
+      "source_revision": "54f2e2d196b21b4cfc6d6464aed220cdb7b16752",
+      "tags": [],
+      "content_hash": "78c62ab30fc197f2a3647ed4639798c76b810c64769359cca79f99a5739b867b",
+      "files": {
+        "SKILL.md": "f02dee546fbc8f6b33ef531c9b61121a937b8043680cdeb0bd817c3ee0399526"
+      }
+    },
     "cf402c47-5a0a-48f1-bebb-38baeded205b": {
       "id": "cf402c47-5a0a-48f1-bebb-38baeded205b",
       "name": "my-debugging",
