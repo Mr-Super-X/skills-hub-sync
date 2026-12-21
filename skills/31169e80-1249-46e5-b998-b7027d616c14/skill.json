@@ -7,15 +7,15 @@
   "source_subpath": "skills/brainstorming",
   "source_revision": "22f0b463e7a5e579904dd6211a520321035526f7",
   "tags": [],
-  "content_hash": "56b935ab0fb5f09284478fcf4726236731be0c6ba0dd89a87b0b99ecb985224f",
+  "content_hash": "50c8ddf41af088c6e7e974d1074d5177ef8f17e676085410c4d16d8de4d5c2f9",
   "files": {
-    "SKILL.md": "2c9ca71f94886f9ca9f4aef055f7cafb3e1a9bdf3aeebf8f4cb547c69405d207",
+    "SKILL.md": "76fc1645fc9f1d0945e523808d7cbcc4df5edc03dfa6b634f52bc20d7f7733d3",
     "builder-check-prompt.md": "36d51a4723d6f0a3ce5811a0ea3b3a8424f07533947e1355f5d8cb8cce40c55e",
-    "scripts/frame-template.html": "7b9418e9939dded0cf8e6a5549a18162b7c7e5495deeefa83a12f3394b81395d",
-    "scripts/helper.js": "43c6d69954a46ec34a2a262bcc62a9a7e83e839c739f199cb72646d397c686e3",
-    "scripts/server.cjs": "a2397d59c7f7bd1a110e258c707ccf47ede42ba8dfc765c03669a3ee81cf3791",
-    "scripts/start-server.sh": "314dd68dc00e8dd94c7491aca8a5f004c7fddffc161e2b07482f29f48d13659a",
+    "scripts/frame-template.html": "82b828d8cb1551238550355eff264e065482272961457e226598b25f9fb9cf0a",
+    "scripts/helper.js": "e295414bfd3e8c96fa8b805bdff987d07df32499506bc371b91b67b89b89d7c3",
+    "scripts/server.cjs": "763abf96510e0b892a1141397b31aa82ef900cf87ed34dde94bc8782baf4a7ca",
+    "scripts/start-server.sh": "e017fb924d456497e1ebc903dd59e8f06dfaef922b436e5bd02f9c128b7a5048",
     "scripts/stop-server.sh": "0b5ccbbd57f62d3ed88993f7940b5ee0e5c0fc9b21c550c623da4f6292e47daf",
-    "visual-companion.md": "6ffcb038b53254bd31debaa15e12dcd4ff24bd63d690e0b644ac6396701cf2e2"
+    "visual-companion.md": "508018aaf70a317f74b3c74e6c8f8f32aecf8f05765826fd909a26a1b3cd3cc9"
   }
 }

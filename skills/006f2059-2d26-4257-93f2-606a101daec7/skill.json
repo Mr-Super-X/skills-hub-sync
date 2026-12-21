@@ -7,9 +7,9 @@
   "source_subpath": "skills/requesting-code-review",
   "source_revision": "22f0b463e7a5e579904dd6211a520321035526f7",
   "tags": [],
-  "content_hash": "9cf1c70af1cab396d64f24a4fe9b9edadf0b19cfb6dcec1c2c78101e15efff0c",
+  "content_hash": "c33d9dc2273b03c20ec6b2ae219e493c62877e3f9ac0f903e59fceb80142def7",
   "files": {
-    "SKILL.md": "2180e14a448e9410bec88e6646a2d1f0ce7fdd58de27388c1e052e929679d2bc",
+    "SKILL.md": "945314838339f49893344b64a86a3efc6cefba961a369595d46d7c16ca82d331",
     "code-reviewer.md": "82e370be6b3447523816286195571e4216ba56ba1ad6ad0e87862294c4c78dcb"
   }
 }

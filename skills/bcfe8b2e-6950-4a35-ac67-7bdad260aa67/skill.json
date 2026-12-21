@@ -7,17 +7,17 @@
   "source_subpath": "skills/writing-skills",
   "source_revision": "22f0b463e7a5e579904dd6211a520321035526f7",
   "tags": [],
-  "content_hash": "4928bc992a4428171210b428eec1114685fead617c9d439447c203e4a1c11d14",
+  "content_hash": "4d00597b32795aee136c416abd181d91c6c958aa9221eaa5582f75bc11e5d8e4",
   "files": {
-    "SKILL.md": "8cb3ac68c6d8c4bb46886b998b09af7989643cab8bd0e46ee86dd62e64546bbe",
+    "SKILL.md": "cbcc3623470fe1a73b81c5f67fd61856e7fe9318129661949355976872bab233",
     "references/CLAUDE_MD_TESTING.md": "0b379a3415e185d3c434b3ad283d8aa132f3022c2a4f210f168865b5986bcef0",
     "references/anthropic-best-practices.md": "217629b356c09c9bd11017c9788e8fc654ca1b32c92d4a51cd490e16dd65e59a",
-    "references/bulletproofing.md": "9397023e6bc85b556a57f3097371363bf03e28e755c57f403f470bcda90e0a23",
-    "references/discovery.md": "c6bbc74af3be90f693f7cbc986af6fa94e8df75f65109b52e96032587f5b92af",
+    "references/bulletproofing.md": "9423fe353eb4772fe9b6b899714a7ce5969426496d48873953a1513579a5c576",
+    "references/discovery.md": "18f7312e871cacdd7fbd687079a77f5bd2c03439a5a72a59611f47e3fba18657",
     "references/flowcharts.md": "8b1f542391f274f0d33f3457ac099a3d317d6877eaa3b8d3b1ebef151b55fda7",
-    "references/graphviz-conventions.dot": "b18a02773875f6c7b92f2a260e88550c92a62549b0009df9d680f7e9541d0ecc",
+    "references/graphviz-conventions.dot": "e2890a593c91370e384b42f2f67b1a6232c9e69dddea7891a0c1c46d7b20b694",
     "references/persuasion-principles.md": "a51bc9bf75189ea73a27b3fb504a2fdfdb966fb1f7f1cdf03203230a216ccc03",
-    "references/testing-skills-with-subagents.md": "ed8a6862c085900135962390530d9dc7637ad6d650b4324ce3b051287a5c3f22",
-    "render-graphs.js": "c7f412cc629461c4d10287e668731874c0497707023e3e3f74a5355eb2cee196"
+    "references/testing-skills-with-subagents.md": "1b2c3c8bf545021e843c90ef36b233e13367a550f8e6368a4e6bb1521f4ca757",
+    "render-graphs.js": "7e5592ceb3182a8b79b751d719550a8a6f0216270e9cc3ca0a80426e52d94454"
   }
 }

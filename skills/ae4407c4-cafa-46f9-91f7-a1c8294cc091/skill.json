@@ -1,0 +1,18 @@
+{
+  "id": "ae4407c4-cafa-46f9-91f7-a1c8294cc091",
+  "name": "teach",
+  "description": "Teach the user a new skill or concept, within this workspace.",
+  "source_type": "git",
+  "source_ref": "https://github.com/mattpocock/skills",
+  "source_subpath": "skills/productivity/teach",
+  "source_revision": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+  "tags": [],
+  "content_hash": "980907ef1e543491376fec8b625752f3d13a9e015d4286ad18ff0e79f5cde479",
+  "files": {
+    "LEARNING-RECORD-FORMAT.md": "084e004cf412d435f40d34a3309d1e6c0e0345b894889fc24c5f0cd573984ca5",
+    "MISSION-FORMAT.md": "44ea82d5f57a626086bde99c70cd229cdef67998e8502c1cbcd50504f57f989a",
+    "RESOURCES-FORMAT.md": "377e70f83d41fdc2623037410600194655a2f7df41000925c24cc437da074ab5",
+    "SKILL.md": "ad3f812b33140704b7d9d209c0e583fea8c75bc779d8157ec3930bb1cb50ba07",
+    "agents/openai.yaml": "80e96a4d492ad8538e609672361e8543b69e7b22ce83be0efc2e5532472ede69"
+  }
+}

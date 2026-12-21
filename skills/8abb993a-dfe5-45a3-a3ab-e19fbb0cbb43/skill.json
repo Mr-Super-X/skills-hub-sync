@@ -7,15 +7,15 @@
   "source_subpath": "skills/using-superpowers",
   "source_revision": "22f0b463e7a5e579904dd6211a520321035526f7",
   "tags": [],
-  "content_hash": "9d51c111baba9db05b42b946d2edc1df5701484cf62bbd310df47f0ebcb630b1",
+  "content_hash": "bb19545e83b7c924d03038d07bb71ae27c3bf668a1b8d98cfde0cfe80ad4cfab",
   "files": {
     "SKILL.md": "82c5c8866ad7f5dd4440ce66bd7806ba48a2f13771beae5cf112e53f08fe36ba",
     "references/antigravity-tools.md": "4880f6de3da4e32f9659ebe7a72b9e0ebfff04e028c2ed96173f86d0387a04c0",
-    "references/claude-code-tools.md": "21479a3fee27448cab8748a3b5687e53bb257883bda9c070426f9a1ab5cebf1b",
-    "references/codex-tools.md": "1a38ad9b188c393052f58d95657a1c35ea6aafc8b5a27f198f3922912f70bbe7",
-    "references/gemini-tools.md": "62b9157bcb0ee3c6784e3d0da0798ddfa5872f9e0c34bea48f3079dabea71965",
-    "references/hermes-tools.md": "e2185c976a3c87503910e05e2aea58cc89bc8e569bb624b93df9958ac47a9190",
-    "references/muse-tools.md": "5a1da5c575fe18456ca71cd47ebfd8a38c745f8d82a67fe64d5b83080000eeb3",
+    "references/claude-code-tools.md": "5a7c8f2c9581525601cdbb572cec33fe318ff74f7bdc21c93eed33204462713e",
+    "references/codex-tools.md": "43985d1b0920c09da26abceba33497721ba588949924d5f8a3ef658463e299a3",
+    "references/gemini-tools.md": "3bfd8e6e168458f2d1096f293c4b62d2ae445d4130f7de58c6327b2625fba0b9",
+    "references/hermes-tools.md": "994ba908f7555ddae085188612348790049d1b44d0e43243ee9fbfb6ffd62956",
+    "references/muse-tools.md": "388630c08b649d79b1e16c49ba6a9a9f7716a55f8f5672be03c043d51c358916",
     "references/pi-tools.md": "703dbc83d23ecab9c6f388460c38abc482e9dee2fe6772a8c7a255152ad3a4d5"
   }
 }

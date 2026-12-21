@@ -7,10 +7,10 @@
   "source_subpath": "skills/executing-plans",
   "source_revision": "22f0b463e7a5e579904dd6211a520321035526f7",
   "tags": [],
-  "content_hash": "e9619287b9241d3fcecbd07d73d48fa239f0668da018cc42d4177c96eb336a25",
+  "content_hash": "39a51b1323c7d131fc3c51111be9dde3da73af719ce45eb4397b34d67347061b",
   "files": {
-    "SKILL.md": "deaf176fa179827e80f2ea3101db3ea90fdf562ebef340eba761e4687940f5f5",
-    "scripts/task-done": "8cce825bcd73c31c66fa03c401844c8991813443b0b105b6395ad119a104a720",
-    "scripts/task-start": "2c1aaf95b2e6c909d4c9a8ffb37c1691e0fbb58b5e77f6082f5036417be4b4d8"
+    "SKILL.md": "a567f05258a0613e5dce5f00c4e56a0d1be10f58278f8de0855365135890f45e",
+    "scripts/task-done": "0b25f331d6e49af337ebec5602cf7eed03f7aa557fb111c044fd05025cfe9e33",
+    "scripts/task-start": "285c5126779fb5c30456ab3c1808999c7707cb0c8c31bd012bf634b8641937b5"
   }
 }
