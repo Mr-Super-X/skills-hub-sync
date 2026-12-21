@@ -173,6 +173,20 @@
         "visual-companion.md": "508018aaf70a317f74b3c74e6c8f8f32aecf8f05765826fd909a26a1b3cd3cc9"
       }
     },
+    "3184f30a-1af4-450c-8710-173b8eea9a40": {
+      "id": "3184f30a-1af4-450c-8710-173b8eea9a40",
+      "name": "find-docs",
+      "description": "Retrieves up-to-date documentation, API references, and code examples for any developer technology. Use this skill whenever the user asks about a specific library, framework, SDK, CLI tool, or cloud service — even for well-known ones like React, Next.js, Prisma, Express, Tailwind, Django, or Spring Boot. Your training data may not reflect recent API changes or version updates. Always use for: API syntax questions, configuration options, version migration issues, \"how do I\" questions mentioning a library name, debugging that involves library-specific behavior, setup instructions, and CLI tool usage. Use even when you think you know the answer — do not rely on training data for API details, signatures, or configuration options as they are frequently outdated. Always verify against current docs. Prefer this over web search for library documentation and API details.",
+      "source_type": "git",
+      "source_ref": "https://github.com/upstash/context7",
+      "source_subpath": "skills/find-docs",
+      "source_revision": "c06841ef69327d3007203e249266ce7597d96f79",
+      "tags": [],
+      "content_hash": "d97ecb91e7070cba02dfea04e2480f90fd7e7d53a16e2d59456b55dd0d062e8e",
+      "files": {
+        "SKILL.md": "30815e4e20f9e45a48f23e62828f7c0eca0aa3ee50d574a24ddff0944b25e2c8"
+      }
+    },
     "363ab7e3-30eb-43b7-8037-63112579ccad": {
       "id": "363ab7e3-30eb-43b7-8037-63112579ccad",
       "name": "verification-before-completion",
@@ -1430,6 +1444,25 @@
         "SKILL.md": "fd1ce4fa883a256e6578f13a4271b494a18dffaaa6111ab64ca1bc97d4dd8b21"
       }
     },
+    "c44091ed-ea7b-4af8-8a1a-3d98a7233197": {
+      "id": "c44091ed-ea7b-4af8-8a1a-3d98a7233197",
+      "name": "my-morandi-ui-1",
+      "description": "素雅系 UI 设计风格管家：为项目定义并落地统一界面风格（莫兰迪 / 新中式国风 / 极简留白三族，低饱和、重留白、纾缓视觉）。核心流程——随机生成 3 套候选模板给用户选型，不满意可重新随机，选型后锁定 style-tokens.json，严格按 token 实现全部 UI，用 verify_style.py 自动验证通过后才交付。只要用户提到 UI 风格、界面配色、页面美化、视觉统一、设计规范、设计 token、改版换风格、新页面要和现有风格一致、觉得界面\"太丑/太花/太挤\"——即使没有明说\"风格\"二字，也必须使用本技能。",
+      "source_type": "local",
+      "source_ref": null,
+      "source_subpath": null,
+      "source_revision": null,
+      "tags": [],
+      "content_hash": "8bf5b213c0b0aa368f8a3eef61d248340dc3e8f0624c7da5b4fb09f2dfe68616",
+      "files": {
+        "SKILL.md": "e3ab85ab3733c791e4734ddd7be3a58ba2e3fb51f18880e9ef84b102a46dbae0",
+        "evals/evals.json": "9de24895d837149dab748ae9b8f0e6ed85bc312363a40c2b9b12b1128dc0cf55",
+        "references/palettes.md": "eac1669e5562aec5da7c8559d8be0f0f38ca0f1214863b9589c9323f20b77602",
+        "scripts/generate_templates.py": "eabc25aff44ce923a4a24358d9dee53a811bff8a3cbd2a1aaa022ab447b056e0",
+        "scripts/tune_palettes.py": "93c586222b255a8ad4af6c30ad6c08cbc7d9801f6b086795bafb3f8a1d36267c",
+        "scripts/verify_style.py": "262c321794c7befca1c03095bfaab19490bb44b4dd760fe518d183dfb8a6a556"
+      }
+    },
     "cf402c47-5a0a-48f1-bebb-38baeded205b": {
       "id": "cf402c47-5a0a-48f1-bebb-38baeded205b",
       "name": "my-debugging",
@@ -1520,23 +1553,6 @@
         "SKILL.md": "b92809d462e06a3daa0ddb23aef431032ddd5597d150276b542a20ff0cd58335",
         "bin/archify-pr.mjs": "b2d5f6549373fa59a3ca4da98ef10d9a37c8761dd0f330dd4c20a6a573d88546",
         "references/pr-workflow.md": "1f32612fb9cc6fea0cfc23eb2193703c78e4de3f1b7c7849b0d6f3c4ce14f55d"
-      }
-    },
-    "e97836ba-bcc6-4712-9f56-06495fb259d4": {
-      "id": "e97836ba-bcc6-4712-9f56-06495fb259d4",
-      "name": "agent-reach",
-      "description": "只读读取各平台内容：搜索、读帖、看评论、取字幕、查行情和职位。 Use when 用户提到或贴出链接：小红书/xiaohongshu、B站/bilibili、Twitter/X、Reddit、 YouTube（字幕、转录）、GitHub、V2EX、雪球/股票行情、LinkedIn/Boss直聘 职位、 Instagram、Facebook、小宇宙播客；或说\"帮我搜/看看/读一下这个链接\"而自带网页搜索/读取不可用、失败或拿不到正文； 或要安装、加上/去掉某个平台、登录/退出、看状态、更新、卸载 Agent Reach。 不做：发帖、评论、点赞、私信等任何写操作；不替用户登录、不索要密码。 公开内容优先用 Agent 自带工具，Reach 补缺口。",
-      "source_type": "local",
-      "source_ref": null,
-      "source_subpath": null,
-      "source_revision": null,
-      "tags": [],
-      "content_hash": "71332c164bf43e9085bc589796fb975dfb2cf8b7b6db69eee129d587d09ec96b",
-      "files": {
-        "SKILL.md": "b8b8a01b460fec74b09bf0342ca0b9056972e7e4dc5d13737e0adf48d817868a",
-        "references/capabilities.md": "6ca5346268f1cd67939b0246e90fa5c5cf4cb02a05666ef384d70967b2679507",
-        "references/maintenance.md": "40c4d09f0cba5943a69c9b896fd25efb41b41e2ae1619c798a1cdd40158b6c46",
-        "references/sessions.md": "bafb4262b1b20e7a38eb1dc8b2d67ce1bb5ad85891f510e59d25f667c3989a63"
       }
     },
     "ec217474-0eb4-4655-a2bc-97e5670e2605": {
