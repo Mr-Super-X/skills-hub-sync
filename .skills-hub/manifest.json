@@ -187,6 +187,20 @@
         "SKILL.md": "30815e4e20f9e45a48f23e62828f7c0eca0aa3ee50d574a24ddff0944b25e2c8"
       }
     },
+    "34c1f2b4-3e23-4fd1-aa7f-61e5e5373eb2": {
+      "id": "34c1f2b4-3e23-4fd1-aa7f-61e5e5373eb2",
+      "name": "my-business-analysis",
+      "description": "指导业务调查、领域理解、业务建模、核心业务识别及业务知识传递。适用于熟悉陌生项目、通过前后端代码还原业务、理解复杂业务背景、梳理业务流程与规则、分析业务领域及其关联关系等场景。不用于业务背景明确且无需进一步调查的常规实现任务，不替代产品设计、需求设计或技术方案设计。",
+      "source_type": "local",
+      "source_ref": null,
+      "source_subpath": null,
+      "source_revision": null,
+      "tags": [],
+      "content_hash": "ae101a10d78d905d7f470c67829721724fa94a726d7136e7c5cd7f6776b0f718",
+      "files": {
+        "SKILL.md": "26088689185880507e5854293582c27c56c1218e1f8faa064e5426a67e3c4ea5"
+      }
+    },
     "363ab7e3-30eb-43b7-8037-63112579ccad": {
       "id": "363ab7e3-30eb-43b7-8037-63112579ccad",
       "name": "verification-before-completion",
@@ -1655,6 +1669,20 @@
       "content_hash": "6c0cbde45f9818b023571c038e7c877114e96a8b415f820e558a12028fbb00d6",
       "files": {
         "SKILL.md": "d1ed90fe676094c1161c90ccc4058cc68b61cdb7feffc8a89c6a8185b6cb1e20"
+      }
+    },
+    "fc26ed43-5cfe-4d1b-af8a-0c5f964df584": {
+      "id": "fc26ed43-5cfe-4d1b-af8a-0c5f964df584",
+      "name": "my-product-design",
+      "description": "指导产品发现、问题定义、用户场景分析、产品方案设计、功能规划、信息架构、用户流程、原型设计及产品效果验证。适用于将业务问题或产品构想转化为解决方案、设计新功能、优化现有产品、制作和验证产品原型等场景。不用于产品方案明确且无需设计决策的常规实现任务，不替代深度业务分析、详细技术方案设计、专业视觉设计或生产级代码实现。",
+      "source_type": "local",
+      "source_ref": null,
+      "source_subpath": null,
+      "source_revision": null,
+      "tags": [],
+      "content_hash": "a8acfa7d6547fd9a8ebea389af9ecdf328788fb0d84418db779a7b263124464f",
+      "files": {
+        "SKILL.md": "416ac0472c01226cf38a3d3eec06d8d7311c4289ca4a14cbf4596724bccac5f1"
       }
     }
   }

@@ -1,0 +1,14 @@
+{
+  "id": "34c1f2b4-3e23-4fd1-aa7f-61e5e5373eb2",
+  "name": "my-business-analysis",
+  "description": "指导业务调查、领域理解、业务建模、核心业务识别及业务知识传递。适用于熟悉陌生项目、通过前后端代码还原业务、理解复杂业务背景、梳理业务流程与规则、分析业务领域及其关联关系等场景。不用于业务背景明确且无需进一步调查的常规实现任务，不替代产品设计、需求设计或技术方案设计。",
+  "source_type": "local",
+  "source_ref": null,
+  "source_subpath": null,
+  "source_revision": null,
+  "tags": [],
+  "content_hash": "ae101a10d78d905d7f470c67829721724fa94a726d7136e7c5cd7f6776b0f718",
+  "files": {
+    "SKILL.md": "26088689185880507e5854293582c27c56c1218e1f8faa064e5426a67e3c4ea5"
+  }
+}

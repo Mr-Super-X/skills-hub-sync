@@ -1,0 +1,14 @@
+{
+  "id": "fc26ed43-5cfe-4d1b-af8a-0c5f964df584",
+  "name": "my-product-design",
+  "description": "指导产品发现、问题定义、用户场景分析、产品方案设计、功能规划、信息架构、用户流程、原型设计及产品效果验证。适用于将业务问题或产品构想转化为解决方案、设计新功能、优化现有产品、制作和验证产品原型等场景。不用于产品方案明确且无需设计决策的常规实现任务，不替代深度业务分析、详细技术方案设计、专业视觉设计或生产级代码实现。",
+  "source_type": "local",
+  "source_ref": null,
+  "source_subpath": null,
+  "source_revision": null,
+  "tags": [],
+  "content_hash": "a8acfa7d6547fd9a8ebea389af9ecdf328788fb0d84418db779a7b263124464f",
+  "files": {
+    "SKILL.md": "416ac0472c01226cf38a3d3eec06d8d7311c4289ca4a14cbf4596724bccac5f1"
+  }
+}
