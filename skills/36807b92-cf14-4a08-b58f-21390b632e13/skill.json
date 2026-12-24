@@ -1,15 +1,15 @@
 {
   "id": "36807b92-cf14-4a08-b58f-21390b632e13",
   "name": "my-ux-interaction",
-  "description": "当设计、实现或评审用户操作流程、交互状态、反馈、权限呈现或异常恢复时使用。设计交付操作路径及状态规则，实施交付交互变更与真实验证证据，评审交付可定位的发现及依据。纯样式或静态布局任务按对应专项流程处理。",
+  "description": "当需要设计、调整或评审用户操作流程、表单行为、交互状态、权限反馈或异常恢复规则时使用。仅按已确认的规则实现或验证交互，或只调整静态布局与样式时不使用。",
   "source_type": "local",
   "source_ref": null,
   "source_subpath": null,
   "source_revision": null,
   "tags": [],
-  "content_hash": "0faddaebe9f32b54fd7bf2bece7f7d38ddb1ca9a30d0916ad994285f2de3e6f1",
+  "content_hash": "8033a8ee995914a3a243746d8c4aff5e26614d70e41eeb27a12573dff757fc51",
   "files": {
-    "SKILL.md": "45a9cc23816ca2323f4c0a56803b4f995a0950292ef846f461136d3c7e76435b",
+    "SKILL.md": "9a72af0ced81a3e29bd589f40d250216673991efb09d34a79119474df5b2cbe4",
     "references/forms.md": "e4f6781c3ce0a18c0b78ed3d20af83e3ccabcc881a74fbbdc7c05ae1fe05ffe6",
     "references/lists-and-batch-actions.md": "93623566a013bf95f90776d7ae071f9aa15119f83f7ee839d04b3222c1d06c00",
     "references/navigation-and-overlays.md": "f0ce3da5fcb8b0711d5cc320ede4348f53de1661a6a5deb5b2f65f8c1edeacf5"

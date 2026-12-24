@@ -19,15 +19,15 @@
     "079f5d18-4247-42f2-82c3-ee50c17bddf8": {
       "id": "079f5d18-4247-42f2-82c3-ee50c17bddf8",
       "name": "my-comments",
-      "description": "当编写、维护或只读审查非显而易见的业务注释、设计说明、公共接口文档、JSDoc 或 TODO 时使用。维护交付有依据的文本修改和适用的验证结果，审查交付可定位的发现、影响与待确认项。普通代码修改仅检查受影响注释且无专项需求时，沿用任务执行流程。",
+      "description": "当需要编写、维护或审查解释非显而易见业务规则与设计意图的代码注释、设计说明、公共接口文档、JSDoc 或 TODO 时使用。常规改动仅同步受影响的文字、撰写独立文章或处理协作评论时不使用。",
       "source_type": "local",
       "source_ref": null,
       "source_subpath": null,
       "source_revision": null,
       "tags": [],
-      "content_hash": "bfe0738407b980e420b8334dec63ca0a38e441f9572d7993182f65948a2ac7e4",
+      "content_hash": "639c879aa02c6c38d9793897e19e76ca600abcb66313e61b4b0c1cfc78925010",
       "files": {
-        "SKILL.md": "20c4af61e7643e0343a17c82d3bcffb04435d6cad969af1ec496ed18ce570f5c"
+        "SKILL.md": "ad98381678ddedba2ee3ebc29efe3c27ae410a7b31247af71c6ec0850ab5b731"
       }
     },
     "0f9b62b9-bf29-4067-8c8e-6fc36045fa3a": {
@@ -218,15 +218,15 @@
     "36807b92-cf14-4a08-b58f-21390b632e13": {
       "id": "36807b92-cf14-4a08-b58f-21390b632e13",
       "name": "my-ux-interaction",
-      "description": "当设计、实现或评审用户操作流程、交互状态、反馈、权限呈现或异常恢复时使用。设计交付操作路径及状态规则，实施交付交互变更与真实验证证据，评审交付可定位的发现及依据。纯样式或静态布局任务按对应专项流程处理。",
+      "description": "当需要设计、调整或评审用户操作流程、表单行为、交互状态、权限反馈或异常恢复规则时使用。仅按已确认的规则实现或验证交互，或只调整静态布局与样式时不使用。",
       "source_type": "local",
       "source_ref": null,
       "source_subpath": null,
       "source_revision": null,
       "tags": [],
-      "content_hash": "0faddaebe9f32b54fd7bf2bece7f7d38ddb1ca9a30d0916ad994285f2de3e6f1",
+      "content_hash": "8033a8ee995914a3a243746d8c4aff5e26614d70e41eeb27a12573dff757fc51",
       "files": {
-        "SKILL.md": "45a9cc23816ca2323f4c0a56803b4f995a0950292ef846f461136d3c7e76435b",
+        "SKILL.md": "9a72af0ced81a3e29bd589f40d250216673991efb09d34a79119474df5b2cbe4",
         "references/forms.md": "e4f6781c3ce0a18c0b78ed3d20af83e3ccabcc881a74fbbdc7c05ae1fe05ffe6",
         "references/lists-and-batch-actions.md": "93623566a013bf95f90776d7ae071f9aa15119f83f7ee839d04b3222c1d06c00",
         "references/navigation-and-overlays.md": "f0ce3da5fcb8b0711d5cc320ede4348f53de1661a6a5deb5b2f65f8c1edeacf5"
@@ -265,15 +265,15 @@
     "444368a1-7412-4fa7-bd53-57a9284e3ceb": {
       "id": "444368a1-7412-4fa7-bd53-57a9284e3ceb",
       "name": "my-architecture-page-doc",
-      "description": "当用户要求输出页面级架构文档 / 页面设计文档时使用。提供用户操作流程、UI 交互映射、状态机、调用链、状态分布、API 清单、性能、可观测性、可访问性、TODO 十大模块模板与质量检查标准。",
+      "description": "当用户要求交付页面级架构文档或报告，说明页面操作、状态与实现调用链的对应关系时使用。仅规划布局、制作原型、解释代码或评审架构而不要求该文档时不使用。",
       "source_type": "local",
       "source_ref": null,
       "source_subpath": null,
       "source_revision": null,
       "tags": [],
-      "content_hash": "568bc261a3e731bb76940631431c06d553af1726ebbabc3bee617d0789ac5492",
+      "content_hash": "ce6d644e7943728923fa294c03e55cb6a51377cfbd70ec8efc9308a8845d426b",
       "files": {
-        "SKILL.md": "c7eb130c2cd31cf4e379b4567299b4ae67881451315198d25921610b50b6b4f9"
+        "SKILL.md": "fe80827084cc0926f856be6149e11620566ea470b4b3812aef078c45bdb1573d"
       }
     },
     "450d1e2a-7338-482f-80db-ef54f6f7d318": {
@@ -350,29 +350,29 @@
     "52692091-d5b0-4372-a1d6-1e7fdbca6437": {
       "id": "52692091-d5b0-4372-a1d6-1e7fdbca6437",
       "name": "my-commit-standard",
-      "description": "Use when 编写、生成、修改或审查 Git commit message、提交信息、提交标题，或准备执行 git commit；即使用户只提供 diff、变更摘要或要求直接提交，也必须使用。",
+      "description": "当需要编写、修改或审查 Git 提交信息（含提交标题），或准备按授权执行 git commit 时使用。仅查看 diff、总结变更、审查代码或查询提交历史时不使用。生成提交信息不代表获准提交。",
       "source_type": "local",
       "source_ref": null,
       "source_subpath": null,
       "source_revision": null,
       "tags": [],
-      "content_hash": "713bef7e7bec5daaa239ca01cf0c35a63efadf113fa53e894ea5f8a0f38b2a64",
+      "content_hash": "157a15327bb9199bff9485ffd4bb18816759366fa8fbe774e2402ecf1125ad1e",
       "files": {
-        "SKILL.md": "0e2503858d27408ebc5c87a5a105fe5ae9f6cc5996371de03a299eb5e93dee7b"
+        "SKILL.md": "59a35f14148690827c0647442153268f8eaf5c9cd1268e5abf9a614cd6289577"
       }
     },
     "5dacfbdc-e917-446d-81dd-684d6d13c691": {
       "id": "5dacfbdc-e917-446d-81dd-684d6d13c691",
       "name": "my-frontend-architecture",
-      "description": "当前端需要定义或评审模块职责、目录归属、跨模块依赖、公共接口、数据流、共享状态或架构迁移时使用。评审交付有证据的发现，设计交付架构决策和实施条件，实施交付实际变更与迁移验证。沿用既有边界的局部组件、样式和交互工作按对应专项处理。",
+      "description": "当需要定义、调整或评审前端模块边界、模块间依赖与公共契约、跨模块数据流、共享状态或架构迁移时使用。沿用已有模块边界，仅调整单个组件的接口、局部状态、样式或交互时不使用。",
       "source_type": "local",
       "source_ref": null,
       "source_subpath": null,
       "source_revision": null,
       "tags": [],
-      "content_hash": "36b848e11059cdef69b9eebf5417613a31797035eec2fcd7a0ff964592e13c23",
+      "content_hash": "16cc026fde7d61ad71dda149ea875bd748a6bbe04bcac217f82cf495f4d2c6f4",
       "files": {
-        "SKILL.md": "de5c02bb52175b1325f60db8e3034010d4a17225a48f2d2b6e4d1f10c95ccc95",
+        "SKILL.md": "065d420b0b5e1b1e9a320a9cf0ac6ec688b257886b82d5ae5c50aff2345dd7d9",
         "references/dependency-boundaries.md": "f403b6a94247193de416b42bc3e691c563fe75f517b46f1c0e0f86a786586e3d",
         "references/staged-migration.md": "ce752950ae05bca576a82694b37891cedee6a7cd7ad10e565dd420cadd7eb84a"
       }
@@ -456,15 +456,15 @@
     "77309fe7-3eba-4d0a-8080-a5d7c92b576b": {
       "id": "77309fe7-3eba-4d0a-8080-a5d7c92b576b",
       "name": "my-fe-be-integration",
-      "description": "当需要核验前后端接口契约或数据映射、接入真实服务、按环境切换 Mock、定位跨层请求异常或验收真实集成链路时使用。按任务交付契约差异、诊断证据、接入结果或联调结论。仅验收业务功能且无需核对前后端集成时，使用专项测试流程。",
+      "description": "当需要核验或调整前后端契约、数据映射或真实请求来源，接入真实服务、切换 Mock、排查跨层异常或验收集成链路时使用。仅按可信契约调用现有接口，或只验收业务功能且无需核对集成链路时不使用。",
       "source_type": "local",
       "source_ref": null,
       "source_subpath": null,
       "source_revision": null,
       "tags": [],
-      "content_hash": "cb2e1270e42f45266f4ddac0a957aa6b462c18f9434317cdb5c733caa5206ad9",
+      "content_hash": "9d36078b01809f2790a79d9c46b4be441dfc86fc7f4e471e99ad978282a28e43",
       "files": {
-        "SKILL.md": "bd9209389fa07575c84d92725cf7ac75a5de7c2009803df51fc31aa024d591e5",
+        "SKILL.md": "5c67db31dc34565109fa80aabc12b120aba48ba4f9daeb095cf8161d36fb6611",
         "evals/evals.json": "a6903abef4996ff883757dea4d0c07c1e973ec88e24b661211048d5502bbe7f1",
         "evals/validate_structure.py": "28f43a10744040d47bfa324fba8115ebd9ac781d63d2ea2dc74e6bdcb54dda5f",
         "references/contract-checklist.md": "130e0f049f6f5b1c50aab71f123e6dad47b715435ff6b51faf98b6d21e0f7a15",
@@ -477,29 +477,29 @@
     "7ecd4e1a-c4c4-4ade-8a6e-2e5253d13a64": {
       "id": "7ecd4e1a-c4c4-4ade-8a6e-2e5253d13a64",
       "name": "my-subagent-orchestration",
-      "description": "在需要决定是否委派子任务、协调多个代理串行或并行执行，或组织独立复核时使用。产出协作方式、适用的子任务契约及复核结论。单会话内的常规工具批量调用按任务自身流程处理。",
+      "description": "当需要评估或执行子代理委派、协调多个代理协作，或组织独立复核时使用。单会话内拆分步骤、批量调用工具或自行复查时不使用。加载本技能不代表获得委派授权。",
       "source_type": "local",
       "source_ref": null,
       "source_subpath": null,
       "source_revision": null,
       "tags": [],
-      "content_hash": "392bd8c484f002ac14443f0c7af790fbedcae7ce9b51bfb752e1437e1cd46e21",
+      "content_hash": "7ccc2fc9190db0d8c100ac604ba7ea139ff811d67dc6c262737e6e21cb0013fc",
       "files": {
-        "SKILL.md": "8f4fd1df7ed17ea48bea999ab61ddd3a575fb32d46da2685fbda13a5b18aa80c"
+        "SKILL.md": "f6fee82126b47b1d8b205574f49d7da0f4401fcc6e8443519e0dc924877d7a45"
       }
     },
     "81187714-9707-4de7-8c66-dcc112a67179": {
       "id": "81187714-9707-4de7-8c66-dcc112a67179",
       "name": "my-tech-blog",
-      "description": "撰写技术文章 / 技术博客 / 踩坑总结 / 最佳实践文章时使用。提供 8 章节强制结构、标题与 TL;DR 规范、代码块与图表规范、各平台长度建议、发布前质量自检清单。",
+      "description": "当用户要求撰写技术文章、技术博客或面向读者的踩坑总结、最佳实践文章时使用。仅解答技术问题、排查报错、总结变更或编写项目说明、接口文档和内部排障记录时不使用。",
       "source_type": "local",
       "source_ref": null,
       "source_subpath": null,
       "source_revision": null,
       "tags": [],
-      "content_hash": "eae88df3d171afb03408353bd35fe2e5385480232b2ca9864e14f64910592219",
+      "content_hash": "1bcba77afb3ee965972342a248b710511fa8d382b8f941db719955688cd60afd",
       "files": {
-        "SKILL.md": "3108f1a5faebe7a1f29ba4874e3b5874e8fbfa1ca8bbd8dab2e694814ef9aa9d"
+        "SKILL.md": "a9a563df2719ee958df652779e5f25f6a60e6b726cd96045f4b0f7288b19d9cc"
       }
     },
     "8580ac0c-0f28-4c0f-8331-a4f075c0551a": {
@@ -520,15 +520,15 @@
     "89501569-53e5-4f81-81e6-7cb3bcba86a9": {
       "id": "89501569-53e5-4f81-81e6-7cb3bcba86a9",
       "name": "my-component-design",
-      "description": "当设计、实现、重构或只读评审前端组件的职责、拆分、组合、对外接口、状态归属或资源生命周期时使用。设计交付边界与契约，实施交付变更和验证证据，评审交付可定位的发现。纯样式、单纯操作流程设计和跨业务模块架构调整遵循对应专项流程。",
+      "description": "当需要设计、拆分、重构或评审前端组件职责、组合方式、公开接口、状态归属或资源生命周期时使用。仅复用现有组件、调整调用处的属性值或修改外观，且不改变组件契约和职责时不使用。",
       "source_type": "local",
       "source_ref": null,
       "source_subpath": null,
       "source_revision": null,
       "tags": [],
-      "content_hash": "ddf2bc6441c4e241d83caecbbe7b34204f58fd276da7c055c862ea5c569c5a6c",
+      "content_hash": "9e8738dfc2d7e02eab71ab12cb9f59977b531c4de6e6dd6784ce791189c3f268",
       "files": {
-        "SKILL.md": "44868447e1e842a9982790e1bf5a9f90ffe8e9039017a5b169ace76510bea5d5",
+        "SKILL.md": "fb339b320fcaf33a9c61d128b1b5e95e5b0d6800f26e17ce41d970c9970eb05c",
         "references/public-component-compatibility.md": "8fe766bf1c3aa1ef0915dfc7180d77a19df34fa2c9fdd7e1559472f6511dc285",
         "references/state-and-lifecycle.md": "71af28e899a92922895058f1a8aa403b1e72a695b206ce8dbcfabbc074d76d59"
       }
@@ -1461,15 +1461,15 @@
     "c44091ed-ea7b-4af8-8a1a-3d98a7233197": {
       "id": "c44091ed-ea7b-4af8-8a1a-3d98a7233197",
       "name": "my-morandi-ui-1",
-      "description": "素雅系 UI 设计风格管家：为项目定义并落地统一界面风格（莫兰迪 / 新中式国风 / 极简留白三族，低饱和、重留白、纾缓视觉）。核心流程——随机生成 3 套候选模板给用户选型，不满意可重新随机，选型后锁定 style-tokens.json，严格按 token 实现全部 UI，用 verify_style.py 自动验证通过后才交付。只要用户提到 UI 风格、界面配色、页面美化、视觉统一、设计规范、设计 token、改版换风格、新页面要和现有风格一致、觉得界面\"太丑/太花/太挤\"——即使没有明说\"风格\"二字，也必须使用本技能。",
+      "description": "当用户要求为项目选定或落地莫兰迪、新中式国风或极简留白风格，或需要沿用、验证本技能已锁定的 style-tokens.json 时使用。仅要求美化页面、调整配色或间距、沿用其他设计系统，或只提到设计 token 而未指定上述风格或体系时不使用。",
       "source_type": "local",
       "source_ref": null,
       "source_subpath": null,
       "source_revision": null,
       "tags": [],
-      "content_hash": "8bf5b213c0b0aa368f8a3eef61d248340dc3e8f0624c7da5b4fb09f2dfe68616",
+      "content_hash": "c0567cbf35d0789f94bb276d7b2403ec86efe8b3f54e9ef30c0d24039fd0e0e7",
       "files": {
-        "SKILL.md": "e3ab85ab3733c791e4734ddd7be3a58ba2e3fb51f18880e9ef84b102a46dbae0",
+        "SKILL.md": "53c7b0dc82c63abf83649ffd2d794d0d549b1b8d83bbfd585e53ed69c0ccbf8c",
         "evals/evals.json": "9de24895d837149dab748ae9b8f0e6ed85bc312363a40c2b9b12b1128dc0cf55",
         "references/palettes.md": "eac1669e5562aec5da7c8559d8be0f0f38ca0f1214863b9589c9323f20b77602",
         "scripts/generate_templates.py": "eabc25aff44ce923a4a24358d9dee53a811bff8a3cbd2a1aaa022ab447b056e0",
@@ -1508,15 +1508,15 @@
     "cfab444e-8440-4916-bfc7-08aafe67263a": {
       "id": "cfab444e-8440-4916-bfc7-08aafe67263a",
       "name": "my-delivery-checklist",
-      "description": "用于跨模块、高风险、正式移交或需汇总多方证据与未完成验收项的工程交付。核对最终差异、有效证据、完成程度及剩余条件。局部低风险变更按任务执行流程交付，独立测试报告按专项测试流程处理。",
+      "description": "当交付工程变更涉及跨模块影响、高风险、正式移交、汇总多方证据或协调多个未完成的必要验收项之一时使用。不满足上述条件的局部低风险交付和独立测试报告不使用。",
       "source_type": "local",
       "source_ref": null,
       "source_subpath": null,
       "source_revision": null,
       "tags": [],
-      "content_hash": "b884466332f96f47b3555497153a81b393b6646a6ec489a237a2696ca6e6764b",
+      "content_hash": "2075c593a6d6ebf8f734001bff27c3512fb70a70a9d82b5c29f28dbed7282faf",
       "files": {
-        "SKILL.md": "90fe6a06f14a5e792b8e51e0529126d51ea217a874f8f0e34c1d9d6b8620a9d9"
+        "SKILL.md": "0895b7e0afb33d1770178d350535a995bee5a6a9ffbea48e7413e69503675e37"
       }
     },
     "cfc8838f-84e8-4134-9361-3a43b082b0ec": {
@@ -1569,15 +1569,15 @@
     "db16b95b-e79d-486c-9c4b-1391f8270803": {
       "id": "db16b95b-e79d-486c-9c4b-1391f8270803",
       "name": "my-research",
-      "description": "指导外部信息检索、技术文档查询、社区排坑、事实核验及技术调研，将可靠信息转化为适用于实际项目的技术判断和解决方案。适用于查询版本相关的技术信息、调查报错和已知缺陷、查找社区实践、核实不确定的主张、分析技术方案或读取外部资料。已有充分可靠依据的简单任务无需加载，不替代项目内部调查、依赖管理、根因诊断或实际运行验证。",
+      "description": "当需要检索外部资料、查询技术文档、查找社区实践或已知缺陷、核验外部主张或开展多来源技术调研时使用。仅调查项目内部代码、用本地类型或源码即可确认用法，或已有充分可靠依据且无需外部核验时不使用。",
       "source_type": "local",
       "source_ref": null,
       "source_subpath": null,
       "source_revision": null,
       "tags": [],
-      "content_hash": "93d5b81cd4bd9fc0ee9c774c6dbd936d85fce37976d14d886652b92f6712b2bc",
+      "content_hash": "86409bf369b21a175a94ecb72fd273db163e111d5503e04f0c2d76dc00563e58",
       "files": {
-        "SKILL.md": "9c56dcf81966d7e471ef5077bfab545df6e7c90bbcf08d5a40f71d78fb9dbd38"
+        "SKILL.md": "9f82ef8da09831b62caad709def0c0244495a452b4bc42fb853f6fdf98ddc347"
       }
     },
     "e786f4f5-a7cb-475f-a92d-de89c3a7daa5": {
@@ -1600,15 +1600,15 @@
     "ec217474-0eb4-4655-a2bc-97e5670e2605": {
       "id": "ec217474-0eb4-4655-a2bc-97e5670e2605",
       "name": "my-css-style",
-      "description": "当设计、实现、修改、重构、排查或只读审查前端样式、组件外观、容器布局与响应式行为时使用。设计交付布局或呈现约束，实施交付样式变更和实际渲染证据，排障或审查交付可定位的依据、影响和待验证项。页面区块规划、骨架确认和业务交互规则按对应专项流程处理。",
+      "description": "当需要设计、修改、排查或审查 CSS 布局、响应式适配、层叠、主题、样式作用域或共享样式时使用。仅按既有约定做影响明确的局部样式微调，或只规划页面信息层级而不涉及样式判断时不使用。",
       "source_type": "local",
       "source_ref": null,
       "source_subpath": null,
       "source_revision": null,
       "tags": [],
-      "content_hash": "79f8e9477406af9aae967e2d1d83ff3cce2784b0b193fb24f0a527985ca9f1b8",
+      "content_hash": "87ba8d32313bf5e0f8c166211963dfd40c28cfd92fe85f45061cb0971759dd84",
       "files": {
-        "SKILL.md": "7b028125590e47c3e51d9f1e8ef291284aea069588473b20dcfc007d852c3d7a",
+        "SKILL.md": "4d602afa03762c25913f79de9f653dc5d60362195729d29931e3c4fa09c0c280",
         "references/cascade-and-overrides.md": "fc3e5a5cd905890e2f1fa20f7054e2b2a0e00c0d5480642e9cd57f464939b7fd",
         "references/declarations-and-side-effects.md": "118a61e7942239be6ac530da1380ecc05996438798129c07f84a66960c67571f",
         "references/layout-and-responsive.md": "a1530f6cffc1589ba5f468045b298e325ac3db428aa715ee769bb8a6214d8f51",
@@ -1632,15 +1632,15 @@
     "f3a2881b-f20b-4cfa-bd97-22f08fa16497": {
       "id": "f3a2881b-f20b-4cfa-bd97-22f08fa16497",
       "name": "my-dependencies",
-      "description": "用于外部依赖的选型、引入、升级、替换、来源与兼容性风险核查，或 MCP 等外部工具接入。交付查证依据、实际解析结果、安全和验证证据。单个 API、版本行为或 CLI 参数可用对应版本的可靠证据直接查证。",
+      "description": "当需要选型、新增、升级或替换外部依赖，接入 MCP 等外部工具，或专项核查第三方兼容性、来源或安全风险时使用。仅调用已接入的工具，或核对单个 API 签名、版本行为或 CLI 参数且无上述风险时不使用。",
       "source_type": "local",
       "source_ref": null,
       "source_subpath": null,
       "source_revision": null,
       "tags": [],
-      "content_hash": "14b039e2ed1772731a6d0b2f6603068d11ba2ad94d630cdc5953bbd2818d488e",
+      "content_hash": "2959fd083bbe2dcc4a3147cbfbfd2ea61fc97bb81bee86371bdcb781e3dcb4df",
       "files": {
-        "SKILL.md": "0876e9df9bcde085f1e5d72239aa2021430b61406bdd4badb69f3ee766e7d386"
+        "SKILL.md": "fa88109da766b1414e9340ea347f2571f28aef5ca67b72c3aedc3e074bd2b872"
       }
     },
     "f4cb800b-c264-4efa-8c58-e1429d27307f": {

@@ -1,15 +1,15 @@
 {
   "id": "77309fe7-3eba-4d0a-8080-a5d7c92b576b",
   "name": "my-fe-be-integration",
-  "description": "当需要核验前后端接口契约或数据映射、接入真实服务、按环境切换 Mock、定位跨层请求异常或验收真实集成链路时使用。按任务交付契约差异、诊断证据、接入结果或联调结论。仅验收业务功能且无需核对前后端集成时，使用专项测试流程。",
+  "description": "当需要核验或调整前后端契约、数据映射或真实请求来源，接入真实服务、切换 Mock、排查跨层异常或验收集成链路时使用。仅按可信契约调用现有接口，或只验收业务功能且无需核对集成链路时不使用。",
   "source_type": "local",
   "source_ref": null,
   "source_subpath": null,
   "source_revision": null,
   "tags": [],
-  "content_hash": "cb2e1270e42f45266f4ddac0a957aa6b462c18f9434317cdb5c733caa5206ad9",
+  "content_hash": "9d36078b01809f2790a79d9c46b4be441dfc86fc7f4e471e99ad978282a28e43",
   "files": {
-    "SKILL.md": "bd9209389fa07575c84d92725cf7ac75a5de7c2009803df51fc31aa024d591e5",
+    "SKILL.md": "5c67db31dc34565109fa80aabc12b120aba48ba4f9daeb095cf8161d36fb6611",
     "evals/evals.json": "a6903abef4996ff883757dea4d0c07c1e973ec88e24b661211048d5502bbe7f1",
     "evals/validate_structure.py": "28f43a10744040d47bfa324fba8115ebd9ac781d63d2ea2dc74e6bdcb54dda5f",
     "references/contract-checklist.md": "130e0f049f6f5b1c50aab71f123e6dad47b715435ff6b51faf98b6d21e0f7a15",

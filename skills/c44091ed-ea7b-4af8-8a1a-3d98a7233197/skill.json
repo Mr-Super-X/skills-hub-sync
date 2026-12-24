@@ -1,15 +1,15 @@
 {
   "id": "c44091ed-ea7b-4af8-8a1a-3d98a7233197",
   "name": "my-morandi-ui-1",
-  "description": "素雅系 UI 设计风格管家：为项目定义并落地统一界面风格（莫兰迪 / 新中式国风 / 极简留白三族，低饱和、重留白、纾缓视觉）。核心流程——随机生成 3 套候选模板给用户选型，不满意可重新随机，选型后锁定 style-tokens.json，严格按 token 实现全部 UI，用 verify_style.py 自动验证通过后才交付。只要用户提到 UI 风格、界面配色、页面美化、视觉统一、设计规范、设计 token、改版换风格、新页面要和现有风格一致、觉得界面\"太丑/太花/太挤\"——即使没有明说\"风格\"二字，也必须使用本技能。",
+  "description": "当用户要求为项目选定或落地莫兰迪、新中式国风或极简留白风格，或需要沿用、验证本技能已锁定的 style-tokens.json 时使用。仅要求美化页面、调整配色或间距、沿用其他设计系统，或只提到设计 token 而未指定上述风格或体系时不使用。",
   "source_type": "local",
   "source_ref": null,
   "source_subpath": null,
   "source_revision": null,
   "tags": [],
-  "content_hash": "8bf5b213c0b0aa368f8a3eef61d248340dc3e8f0624c7da5b4fb09f2dfe68616",
+  "content_hash": "c0567cbf35d0789f94bb276d7b2403ec86efe8b3f54e9ef30c0d24039fd0e0e7",
   "files": {
-    "SKILL.md": "e3ab85ab3733c791e4734ddd7be3a58ba2e3fb51f18880e9ef84b102a46dbae0",
+    "SKILL.md": "53c7b0dc82c63abf83649ffd2d794d0d549b1b8d83bbfd585e53ed69c0ccbf8c",
     "evals/evals.json": "9de24895d837149dab748ae9b8f0e6ed85bc312363a40c2b9b12b1128dc0cf55",
     "references/palettes.md": "eac1669e5562aec5da7c8559d8be0f0f38ca0f1214863b9589c9323f20b77602",
     "scripts/generate_templates.py": "eabc25aff44ce923a4a24358d9dee53a811bff8a3cbd2a1aaa022ab447b056e0",

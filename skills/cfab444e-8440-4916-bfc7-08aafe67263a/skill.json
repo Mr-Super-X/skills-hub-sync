@@ -1,14 +1,14 @@
 {
   "id": "cfab444e-8440-4916-bfc7-08aafe67263a",
   "name": "my-delivery-checklist",
-  "description": "用于跨模块、高风险、正式移交或需汇总多方证据与未完成验收项的工程交付。核对最终差异、有效证据、完成程度及剩余条件。局部低风险变更按任务执行流程交付，独立测试报告按专项测试流程处理。",
+  "description": "当交付工程变更涉及跨模块影响、高风险、正式移交、汇总多方证据或协调多个未完成的必要验收项之一时使用。不满足上述条件的局部低风险交付和独立测试报告不使用。",
   "source_type": "local",
   "source_ref": null,
   "source_subpath": null,
   "source_revision": null,
   "tags": [],
-  "content_hash": "b884466332f96f47b3555497153a81b393b6646a6ec489a237a2696ca6e6764b",
+  "content_hash": "2075c593a6d6ebf8f734001bff27c3512fb70a70a9d82b5c29f28dbed7282faf",
   "files": {
-    "SKILL.md": "90fe6a06f14a5e792b8e51e0529126d51ea217a874f8f0e34c1d9d6b8620a9d9"
+    "SKILL.md": "0895b7e0afb33d1770178d350535a995bee5a6a9ffbea48e7413e69503675e37"
   }
 }

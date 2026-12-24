@@ -1,15 +1,15 @@
 {
   "id": "89501569-53e5-4f81-81e6-7cb3bcba86a9",
   "name": "my-component-design",
-  "description": "当设计、实现、重构或只读评审前端组件的职责、拆分、组合、对外接口、状态归属或资源生命周期时使用。设计交付边界与契约，实施交付变更和验证证据，评审交付可定位的发现。纯样式、单纯操作流程设计和跨业务模块架构调整遵循对应专项流程。",
+  "description": "当需要设计、拆分、重构或评审前端组件职责、组合方式、公开接口、状态归属或资源生命周期时使用。仅复用现有组件、调整调用处的属性值或修改外观，且不改变组件契约和职责时不使用。",
   "source_type": "local",
   "source_ref": null,
   "source_subpath": null,
   "source_revision": null,
   "tags": [],
-  "content_hash": "ddf2bc6441c4e241d83caecbbe7b34204f58fd276da7c055c862ea5c569c5a6c",
+  "content_hash": "9e8738dfc2d7e02eab71ab12cb9f59977b531c4de6e6dd6784ce791189c3f268",
   "files": {
-    "SKILL.md": "44868447e1e842a9982790e1bf5a9f90ffe8e9039017a5b169ace76510bea5d5",
+    "SKILL.md": "fb339b320fcaf33a9c61d128b1b5e95e5b0d6800f26e17ce41d970c9970eb05c",
     "references/public-component-compatibility.md": "8fe766bf1c3aa1ef0915dfc7180d77a19df34fa2c9fdd7e1559472f6511dc285",
     "references/state-and-lifecycle.md": "71af28e899a92922895058f1a8aa403b1e72a695b206ce8dbcfabbc074d76d59"
   }

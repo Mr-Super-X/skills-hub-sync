@@ -1,14 +1,14 @@
 {
   "id": "52692091-d5b0-4372-a1d6-1e7fdbca6437",
   "name": "my-commit-standard",
-  "description": "Use when 编写、生成、修改或审查 Git commit message、提交信息、提交标题，或准备执行 git commit；即使用户只提供 diff、变更摘要或要求直接提交，也必须使用。",
+  "description": "当需要编写、修改或审查 Git 提交信息（含提交标题），或准备按授权执行 git commit 时使用。仅查看 diff、总结变更、审查代码或查询提交历史时不使用。生成提交信息不代表获准提交。",
   "source_type": "local",
   "source_ref": null,
   "source_subpath": null,
   "source_revision": null,
   "tags": [],
-  "content_hash": "713bef7e7bec5daaa239ca01cf0c35a63efadf113fa53e894ea5f8a0f38b2a64",
+  "content_hash": "157a15327bb9199bff9485ffd4bb18816759366fa8fbe774e2402ecf1125ad1e",
   "files": {
-    "SKILL.md": "0e2503858d27408ebc5c87a5a105fe5ae9f6cc5996371de03a299eb5e93dee7b"
+    "SKILL.md": "59a35f14148690827c0647442153268f8eaf5c9cd1268e5abf9a614cd6289577"
   }
 }

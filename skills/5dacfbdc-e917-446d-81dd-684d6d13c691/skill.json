@@ -1,15 +1,15 @@
 {
   "id": "5dacfbdc-e917-446d-81dd-684d6d13c691",
   "name": "my-frontend-architecture",
-  "description": "当前端需要定义或评审模块职责、目录归属、跨模块依赖、公共接口、数据流、共享状态或架构迁移时使用。评审交付有证据的发现，设计交付架构决策和实施条件，实施交付实际变更与迁移验证。沿用既有边界的局部组件、样式和交互工作按对应专项处理。",
+  "description": "当需要定义、调整或评审前端模块边界、模块间依赖与公共契约、跨模块数据流、共享状态或架构迁移时使用。沿用已有模块边界，仅调整单个组件的接口、局部状态、样式或交互时不使用。",
   "source_type": "local",
   "source_ref": null,
   "source_subpath": null,
   "source_revision": null,
   "tags": [],
-  "content_hash": "36b848e11059cdef69b9eebf5417613a31797035eec2fcd7a0ff964592e13c23",
+  "content_hash": "16cc026fde7d61ad71dda149ea875bd748a6bbe04bcac217f82cf495f4d2c6f4",
   "files": {
-    "SKILL.md": "de5c02bb52175b1325f60db8e3034010d4a17225a48f2d2b6e4d1f10c95ccc95",
+    "SKILL.md": "065d420b0b5e1b1e9a320a9cf0ac6ec688b257886b82d5ae5c50aff2345dd7d9",
     "references/dependency-boundaries.md": "f403b6a94247193de416b42bc3e691c563fe75f517b46f1c0e0f86a786586e3d",
     "references/staged-migration.md": "ce752950ae05bca576a82694b37891cedee6a7cd7ad10e565dd420cadd7eb84a"
   }

@@ -1,6 +1,6 @@
 ---
 name: my-commit-standard
-description: Use when 编写、生成、修改或审查 Git commit message、提交信息、提交标题，或准备执行 git commit；即使用户只提供 diff、变更摘要或要求直接提交，也必须使用。
+description: 当需要编写、修改或审查 Git 提交信息（含提交标题），或准备按授权执行 git commit 时使用。仅查看 diff、总结变更、审查代码或查询提交历史时不使用。生成提交信息不代表获准提交。
 ---
 
 # Git 提交信息规范
